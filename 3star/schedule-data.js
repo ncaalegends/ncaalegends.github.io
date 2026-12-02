@@ -139,7 +139,7 @@ const TEAM_SCHEDULES = [
       { week: 8, opponent: "Virginia", location: "vs", stadium: "Bobby Dodd Stadium", teamScore: 70, opponentScore: 0 },
       { week: 9, note: "BYE" },
       { week: 10, opponent: "Stanford", location: "at", stadium: "Stanford Stadium", teamScore: 47, opponentScore: 7 },
-      { week: 11, opponent: "Virginia Tech", location: "vs", stadium: "Bobby Dodd Stadium" },
+      { week: 11, opponent: "Virginia Tech", location: "vs", stadium: "Bobby Dodd Stadium", teamScore: 56, opponentScore: 14 },
       { week: 12, opponent: "Wake Forest", location: "at", stadium: "Allegacy Federal Credit Union Stadium" },
       { week: 13, opponent: "Georgia", location: "at", stadium: "Sanford Stadium" },
       { week: 14, note: "Army-Navy Week" },
