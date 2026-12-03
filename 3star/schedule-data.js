@@ -197,7 +197,7 @@ const TEAM_SCHEDULES = [
       { week: 8, opponent: "Penn State", location: "vs", stadium: "North Dakota State Stadium", teamScore: 35, opponentScore: 31 },
       { week: 9, note: "BYE" },
       { week: 10, opponent: "Minnesota", location: "vs", stadium: "North Dakota State Stadium", teamScore: 35, opponentScore: 7 },
-      { week: 11, opponent: "Northwestern", location: "at", stadium: "Ryan Field" },
+      { week: 11, opponent: "Northwestern", location: "at", stadium: "Ryan Field", teamScore: 45, opponentScore: 31 },
       { week: 12, opponent: "Purdue", location: "vs", stadium: "North Dakota State Stadium" },
       { week: 13, opponent: "Oregon State", location: "at", stadium: "Reser Stadium" },
       { week: 14, note: "Army-Navy Week" },
