@@ -234,7 +234,7 @@ const TEAM_SCHEDULES = [
       { week: 9, opponent: "Minnesota", location: "vs", stadium: "Ohio Stadium", teamScore: 52, opponentScore: 7 },
       { week: 10, opponent: "Maryland", location: "at", stadium: "SECU Stadium", teamScore: 52, opponentScore: 31 },
       { week: 11, opponent: "Illinois", location: "at", stadium: "Gies Memorial Stadium", teamScore: 45, opponentScore: 10 },
-      { week: 12, opponent: "Rutgers", location: "vs", stadium: "Ohio Stadium" },
+      { week: 12, opponent: "Rutgers", location: "vs", stadium: "Ohio Stadium", teamScore: 63, opponentScore: 0 },
       { week: 13, opponent: "Michigan", location: "vs", stadium: "Ohio Stadium" },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, note: "BYE" },
