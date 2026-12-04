@@ -117,7 +117,7 @@ const TEAM_SCHEDULES = [
       { week: 9, opponent: "Wake Forest", location: "vs", stadium: "Kenan Stadium", teamScore: 42, opponentScore: 31 },
       { week: 10, opponent: "California", location: "vs", stadium: "Kenan Stadium", teamScore: 21, opponentScore: 43, sim: true },
       { week: 11, note: "BYE" },
-      { week: 12, opponent: "SMU", location: "at", stadium: "Gerald J. Ford Stadium" },
+      { week: 12, opponent: "SMU", location: "at", stadium: "Gerald J. Ford Stadium", teamScore: 19, opponentScore: 27 },
       { week: 13, opponent: "NC State", location: "vs", stadium: "Kenan Stadium" },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, note: "BYE" },
