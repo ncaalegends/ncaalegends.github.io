@@ -32,15 +32,15 @@ const SEASON = {
   // main/league-data.js — it governs the seasons/<year>/ archive.
   year: 2028,
 
-  currentWeek: 11,
-  statusLine: "WEEK 11",
+  currentWeek: 12,
+  statusLine: "WEEK 12",
   /* Entered as "Monday, August 13th" on the Week 9 advance, back
      when this was free text. The 13th is a Thursday — the date was
      right and the weekday was the typo, so the generated text says
      Thursday now. This is the class of mistake the picker removes:
      nobody types the weekday any more. */
-  nextAdvanceAt: "2026-12-03T23:00:00-05:00",
-  nextAdvance: "Thursday, December 3rd - 11:00 PM EST",
+  nextAdvanceAt: "2026-12-06T23:00:00-05:00",
+  nextAdvance: "Sunday, December 6th - 11:00 PM EST",
 };
 
 /* ------------------------------------------------------------
