@@ -48,10 +48,10 @@ const SEASON = {
   // main/league-data.js — it governs the seasons/<year>/ archive.
   year: 2028,
 
-  currentWeek: 14,
-  statusLine: "WEEK 14 (ARMY-NAVY)",
-  nextAdvanceAt: "2026-12-08T23:00:00-05:00",
-  nextAdvance: "Tuesday, December 8th - 11:00 PM EST",
+  currentWeek: 15,
+  statusLine: "WEEK 15 (CHAMPIONSHIPS)",
+  nextAdvanceAt: "2026-12-10T23:00:00-05:00",
+  nextAdvance: "Thursday, December 10th - 11:00 PM EST",
 };
 
 /* ------------------------------------------------------------
