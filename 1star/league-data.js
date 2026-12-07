@@ -50,8 +50,8 @@ const SEASON = {
 
   currentWeek: 14,
   statusLine: "WEEK 14 (ARMY-NAVY)",
-  nextAdvanceAt: "2026-12-09T23:00:00-05:00",
-  nextAdvance: "Wednesday, December 9th - 11:00 PM EST",
+  nextAdvanceAt: "2026-12-08T23:00:00-05:00",
+  nextAdvance: "Tuesday, December 8th - 11:00 PM EST",
 };
 
 /* ------------------------------------------------------------
