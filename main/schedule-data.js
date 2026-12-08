@@ -84,7 +84,7 @@ const TEAM_SCHEDULES = [
       { week: 12, opponent: "Stanford", location: "at", stadium: "Stanford Stadium", teamScore: 42, opponentScore: 20 },
       { week: 13, opponent: "NC State", location: "at", stadium: "Carter-Finley Stadium", teamScore: 59, opponentScore: 23 },
       { week: 14, note: "Army-Navy Week" },
-      { week: 15, opponent: "Clemson", location: "at", neutral: true, title: "ACC Championship", round: "ccg" },
+      { week: 15, opponent: "Clemson", location: "at", neutral: true, title: "ACC Championship", round: "ccg", teamScore: 28, opponentScore: 12 },
     ],
   },
   {
@@ -106,7 +106,7 @@ const TEAM_SCHEDULES = [
       { week: 12, opponent: "Utah", location: "at", stadium: "Rice-Eccles Stadium", teamScore: 49, opponentScore: 3 },
       { week: 13, opponent: "UCF", location: "vs", stadium: "Amon G. Carter Stadium", teamScore: 63, opponentScore: 14 },
       { week: 14, note: "Army-Navy Week" },
-      { week: 15, opponent: "West Virginia", location: "at", neutral: true, title: "Big 12 Championship", round: "ccg" },
+      { week: 15, opponent: "West Virginia", location: "at", neutral: true, title: "Big 12 Championship", round: "ccg", teamScore: 41, opponentScore: 46 },
     ],
   },
   {
@@ -128,7 +128,7 @@ const TEAM_SCHEDULES = [
       { week: 12, opponent: "Virginia Tech", location: "at", stadium: "Lane Stadium", teamScore: 45, opponentScore: 21 },
       { week: 13, opponent: "South Carolina", location: "vs", stadium: "Clemson Memorial Stadium", teamScore: 61, opponentScore: 13 },
       { week: 14, note: "Army-Navy Week" },
-      { week: 15, opponent: "California", location: "vs", neutral: true, title: "ACC Championship", round: "ccg" },
+      { week: 15, opponent: "California", location: "vs", neutral: true, title: "ACC Championship", round: "ccg", teamScore: 12, opponentScore: 28 },
     ],
   },
   {
@@ -347,7 +347,7 @@ const TEAM_SCHEDULES = [
       { week: 12, opponent: "Arizona", location: "at", stadium: "Casino Del Sol Stadium", teamScore: 38, opponentScore: 20 },
       { week: 13, opponent: "Kansas", location: "vs", stadium: "Milan Puskar Stadium", teamScore: 49, opponentScore: 28 },
       { week: 14, note: "Army-Navy Week" },
-      { week: 15, opponent: "TCU", location: "vs", neutral: true, title: "Big 12 Championship", round: "ccg" },
+      { week: 15, opponent: "TCU", location: "vs", neutral: true, title: "Big 12 Championship", round: "ccg", teamScore: 46, opponentScore: 41 },
     ],
   },
   {
