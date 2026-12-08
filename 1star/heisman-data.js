@@ -333,4 +333,17 @@ const HEISMAN = [
         stats: [["PASS YDS", 3817], ["PASS TD", 25], ["PASS COMP %", 68], ["PASS INT", 9], ["RUSH ATT", 146], ["RUSH YDS", 505]] },
     ],
   },
+  {
+    week: 15,
+    players: [
+      { rank: 1, name: "Grant Lawless", pos: "QB", team: "Clemson", year: "SO (RS)", number: 11, archetype: "Pure Runner", ovr: 93, height: "6'4\"", weight: 200, hometown: "Wendell, NC",
+        stats: [["PASS YDS", 3596], ["PASS TD", 29], ["PASS COMP %", 65], ["PASS INT", 8], ["RUSH ATT", 159], ["RUSH YDS", 701]] },
+      { rank: 2, name: "Jake Fette", pos: "QB", team: "Texas A&M", year: "SO (RS)", number: 16, archetype: "Pure Runner", ovr: 90, height: "6'1\"", weight: 201, hometown: "El Paso, TX",
+        stats: [["PASS YDS", 3559], ["PASS TD", 30], ["PASS COMP %", 71], ["PASS INT", 5], ["RUSH ATT", 129], ["RUSH YDS", 778]] },
+      { rank: 3, name: "Liam Thorpe", pos: "WR", team: "Stanford", year: "JR (RS)", number: 13, archetype: "Elusive Route Runner", ovr: 80, height: "6'0\"", weight: 202, hometown: "Hamburg, NY",
+        stats: [["CATCHES", 89], ["REC YDS", 1714], ["REC TD", 12], ["LONG REC", 87], ["REC YAC", 494], ["DROPS", 9]] },
+      { rank: 4, name: "Bryce Underwood", pos: "QB", team: "LSU", year: "SR", number: 19, archetype: "Backfield Creator", ovr: 91, height: "6'4\"", weight: 230, hometown: "Detroit, MI",
+        stats: [["PASS YDS", 3817], ["PASS TD", 25], ["PASS COMP %", 68], ["PASS INT", 9], ["RUSH ATT", 146], ["RUSH YDS", 505]] },
+    ],
+  },
 ];
