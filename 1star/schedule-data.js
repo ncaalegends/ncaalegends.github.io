@@ -259,7 +259,7 @@ const TEAM_SCHEDULES = [
       { week: 12, opponent: "Middle Tennessee", location: "vs", teamScore: 49, opponentScore: 7 },
       { week: 13, opponent: "Wawa University", location: "at", teamScore: 61, opponentScore: 22 },
       { week: 14, note: "Army-Navy Week" },
-      { week: 15, opponent: "Westeros", location: "vs", neutral: true, title: "C-USA Championship", round: "ccg" },
+      { week: 15, opponent: "Westeros", location: "vs", neutral: true, title: "C-USA Championship", round: "ccg", teamScore: 17, opponentScore: 7 },
     ],
   },
   {
@@ -303,7 +303,7 @@ const TEAM_SCHEDULES = [
       { week: 12, opponent: "Delaware", location: "at", teamScore: 31, opponentScore: 28 },
       { week: 13, opponent: "Sam Houston", location: "at", teamScore: 16, opponentScore: 6 },
       { week: 14, note: "Army-Navy Week" },
-      { week: 15, opponent: "Patriot Tech", location: "at", neutral: true, title: "C-USA Championship", round: "ccg" },
+      { week: 15, opponent: "Patriot Tech", location: "at", neutral: true, title: "C-USA Championship", round: "ccg", teamScore: 7, opponentScore: 17 },
     ],
   },
 ];
