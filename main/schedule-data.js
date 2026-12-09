@@ -237,7 +237,7 @@ const TEAM_SCHEDULES = [
       { week: 12, opponent: "Rutgers", location: "vs", stadium: "Ohio Stadium", teamScore: 63, opponentScore: 0 },
       { week: 13, opponent: "Michigan", location: "vs", stadium: "Ohio Stadium", teamScore: 27, opponentScore: 24 },
       { week: 14, note: "Army-Navy Week" },
-      { week: 15, opponent: "Michigan", location: "vs", neutral: true, title: "Big Ten Championship", round: "ccg" },
+      { week: 15, opponent: "Michigan", location: "vs", neutral: true, title: "Big Ten Championship", round: "ccg", teamScore: 42, opponentScore: 21 },
     ],
   },
   {
@@ -259,7 +259,7 @@ const TEAM_SCHEDULES = [
       { week: 12, opponent: "Vanderbilt", location: "at", stadium: "FirstBank Stadium", teamScore: 65, opponentScore: 7 },
       { week: 13, opponent: "Texas A&M", location: "at", stadium: "Kyle Field", teamScore: 55, opponentScore: 7 },
       { week: 14, note: "Army-Navy Week" },
-      { week: 15, opponent: "LSU", location: "vs", neutral: true, title: "SEC Championship", round: "ccg" },
+      { week: 15, opponent: "LSU", location: "vs", neutral: true, title: "SEC Championship", round: "ccg", teamScore: 28, opponentScore: 14 },
     ],
   },
   {
@@ -325,7 +325,7 @@ const TEAM_SCHEDULES = [
       { week: 12, opponent: "East Carolina", location: "vs", stadium: "Michigan Stadium", teamScore: 28, opponentScore: 0 },
       { week: 13, opponent: "Ohio State", location: "at", stadium: "Ohio Stadium", teamScore: 24, opponentScore: 27 },
       { week: 14, note: "Army-Navy Week" },
-      { week: 15, opponent: "Ohio State", location: "at", neutral: true, title: "Big Ten Championship", round: "ccg" },
+      { week: 15, opponent: "Ohio State", location: "at", neutral: true, title: "Big Ten Championship", round: "ccg", teamScore: 21, opponentScore: 42 },
     ],
   },
   {
@@ -522,7 +522,7 @@ const TEAM_SCHEDULES = [
       { week: 12, opponent: "Ole Miss", location: "vs", stadium: "Tiger Stadium", teamScore: 31, opponentScore: 13 },
       { week: 13, opponent: "Oklahoma", location: "vs", stadium: "Tiger Stadium", teamScore: 29, opponentScore: 28 },
       { week: 14, note: "Army-Navy Week" },
-      { week: 15, opponent: "Texas", location: "at", neutral: true, title: "SEC Championship", round: "ccg" },
+      { week: 15, opponent: "Texas", location: "at", neutral: true, title: "SEC Championship", round: "ccg", teamScore: 14, opponentScore: 28 },
     ],
   },
   {
