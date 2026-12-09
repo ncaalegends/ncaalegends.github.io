@@ -107,6 +107,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "UCF", location: "vs", stadium: "Amon G. Carter Stadium", teamScore: 63, opponentScore: 14 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "West Virginia", location: "at", neutral: true, title: "Big 12 Championship", round: "ccg", teamScore: 41, opponentScore: 46 },
+      { week: 16, opponent: "Boise State", location: "vs", neutral: true, title: "Alamo Bowl", round: "bowl-w1" },
     ],
   },
   {
@@ -129,6 +130,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "South Carolina", location: "vs", stadium: "Clemson Memorial Stadium", teamScore: 61, opponentScore: 13 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "California", location: "vs", neutral: true, title: "ACC Championship", round: "ccg", teamScore: 12, opponentScore: 28 },
+      { week: 16, opponent: "Michigan", location: "vs", stadium: "Clemson Memorial Stadium", round: "cfp-r1" },
     ],
   },
   {
@@ -151,6 +153,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Florida State", location: "at", stadium: "Doak Campbell Stadium", teamScore: 33, opponentScore: 21 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, note: "BYE" },
+      { week: 16, opponent: "Eastern Michigan", location: "vs", neutral: true, title: "Las Vegas Bowl", round: "bowl-w1" },
     ],
   },
   {
@@ -173,6 +176,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Rutgers", location: "vs", stadium: "Autzen Stadium", teamScore: 58, opponentScore: 24 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, note: "BYE" },
+      { week: 16, opponent: "Wake Forest", location: "vs", stadium: "Autzen Stadium", round: "cfp-r1" },
     ],
   },
   {
@@ -195,6 +199,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Florida", location: "vs", stadium: "Doak Campbell Stadium", teamScore: 21, opponentScore: 33 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, note: "BYE" },
+      { week: 17, opponent: "UCF", location: "vs", neutral: true, title: "Sun Bowl", round: "bowl-w2" },
     ],
   },
   {
@@ -304,6 +309,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Georgia Tech", location: "vs", stadium: "Sanford Stadium", teamScore: 45, opponentScore: 13 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, note: "BYE" },
+      { week: 16, opponent: "LSU", location: "at", stadium: "Tiger Stadium", round: "cfp-r1" },
     ],
   },
   {
@@ -326,6 +332,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Ohio State", location: "at", stadium: "Ohio Stadium", teamScore: 24, opponentScore: 27 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "Ohio State", location: "at", neutral: true, title: "Big Ten Championship", round: "ccg", teamScore: 21, opponentScore: 42 },
+      { week: 16, opponent: "Clemson", location: "at", stadium: "Clemson Memorial Stadium", round: "cfp-r1" },
     ],
   },
   {
@@ -348,6 +355,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Kansas", location: "vs", stadium: "Milan Puskar Stadium", teamScore: 49, opponentScore: 28 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "TCU", location: "vs", neutral: true, title: "Big 12 Championship", round: "ccg", teamScore: 46, opponentScore: 41 },
+      { week: 16, opponent: "Wyoming", location: "vs", stadium: "Milan Puskar Stadium", round: "cfp-r1" },
     ],
   },
   {
@@ -370,6 +378,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Kansas State", location: "vs", stadium: "Folsom Field", teamScore: 34, opponentScore: 26 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, note: "BYE" },
+      { week: 16, opponent: "Louisville", location: "at", neutral: true, title: "Pop-Tarts Bowl", round: "bowl-w1" },
     ],
   },
   {
@@ -392,6 +401,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "UConn", location: "vs", stadium: "Allegacy Federal Credit Union Stadium", teamScore: 35, opponentScore: 10 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, note: "BYE" },
+      { week: 16, opponent: "Oregon", location: "at", stadium: "Autzen Stadium", round: "cfp-r1" },
     ],
   },
   {
@@ -436,6 +446,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Duke", location: "vs", stadium: "Hard Rock Stadium", teamScore: 27, opponentScore: 3 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, note: "BYE" },
+      { week: 16, opponent: "Auburn", location: "vs", neutral: true, title: "Birmingham Bowl", round: "bowl-w1" },
     ],
   },
   {
@@ -458,6 +469,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "USC", location: "at", stadium: "Los Angeles Memorial Coliseum", teamScore: 31, opponentScore: 10 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, note: "No conference championship (Independent)" },
+      { week: 16, opponent: "Florida Atlantic", location: "vs", neutral: true, title: "Military Bowl", round: "bowl-w1" },
     ],
   },
   {
@@ -487,6 +499,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "LSU", location: "at", stadium: "Tiger Stadium", teamScore: 28, opponentScore: 29 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, note: "BYE" },
+      { week: 17, opponent: "East Carolina", location: "at", neutral: true, title: "Gator Bowl", round: "bowl-w2" },
     ],
   },
   {
@@ -523,6 +536,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Oklahoma", location: "vs", stadium: "Tiger Stadium", teamScore: 29, opponentScore: 28 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "Texas", location: "at", neutral: true, title: "SEC Championship", round: "ccg", teamScore: 14, opponentScore: 28 },
+      { week: 16, opponent: "Georgia", location: "vs", stadium: "Tiger Stadium", round: "cfp-r1" },
     ],
   },
   {
@@ -546,6 +560,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Missouri", location: "at", stadium: "Faurot Field at Memorial Stadium", teamScore: 21, opponentScore: 22 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, note: "BYE" },
+      { week: 17, opponent: "Washington", location: "at", neutral: true, title: "Music City Bowl", round: "bowl-w2" },
     ],
   },
 ];
