@@ -671,4 +671,17 @@ const HEISMAN = [
         ] },
     ],
   },
+  {
+    week: 16,
+    players: [
+      { rank: 1, name: "Bo Jackson", pos: "HB", team: "Ohio State", year: "SR", number: 25, archetype: "East/West Playmaker", ovr: 96, height: "6'0\"", weight: 225, hometown: "Cleveland, OH",
+        stats: [["RUSH ATT", 207], ["RUSH YDS", 1778], ["YPC", 8], ["RUSH TD", 27], ["CATCHES", 34], ["REC YDS", 356]] },
+      { rank: 2, name: "T.J. Mobley", pos: "HB", team: "Notre Dame", year: "SR (RS)", number: 49, archetype: "East/West Playmaker", ovr: 92, height: "5'10\"", weight: 197, hometown: "Zionsville, IN",
+        stats: [["RUSH ATT", 223], ["RUSH YDS", 1781], ["YPC", 7], ["RUSH TD", 16], ["CATCHES", 33], ["REC YDS", 359]] },
+      { rank: 3, name: "Kaliq Lockett", pos: "WR", team: "Texas", year: "JR (RS)", number: 7, archetype: "Gadget", ovr: 95, height: "6'2\"", weight: 191, hometown: "Dallas, TX",
+        stats: [["CATCHES", 88], ["REC YDS", 1182], ["REC TD", 15], ["LONG REC", 58], ["REC YAC", 639], ["DROPS", 0]] },
+      { rank: 4, name: "King Miller", pos: "HB", team: "Texas", year: "SR (RS)", number: 5, archetype: "East/West Playmaker", ovr: 91, height: "6'0\"", weight: 219, hometown: "Calabasas, CA",
+        stats: [["RUSH ATT", 214], ["RUSH YDS", 1593], ["YPC", 7], ["RUSH TD", 21], ["CATCHES", 19], ["REC YDS", 140]] },
+    ],
+  },
 ];
