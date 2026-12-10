@@ -117,6 +117,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "UConn", location: "vs", teamScore: 28, opponentScore: 14 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "Dillon", location: "vs", neutral: true, title: "Sun Belt Championship", round: "ccg", teamScore: 24, opponentScore: 19 },
+      { week: 16, opponent: "Iowa", location: "vs", round: "cfp-r1" },
     ],
   },
   {
@@ -146,6 +147,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Dillon", location: "at", teamScore: 31, opponentScore: 32 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, note: "BYE" },
+      { week: 16, opponent: "New Mexico State", location: "vs", neutral: true, title: "Boca Raton Bowl", round: "bowl-w1" },
     ],
   },
   {
@@ -168,6 +170,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Appalachian State", location: "vs", teamScore: 32, opponentScore: 31 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "Baldwin Wallace", location: "at", neutral: true, title: "Sun Belt Championship", round: "ccg", teamScore: 19, opponentScore: 24 },
+      { week: 16, opponent: "Utah", location: "vs", neutral: true, title: "New Mexico Bowl", round: "bowl-w1" },
     ],
   },
 
@@ -192,6 +195,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "New Glarus", location: "at", teamScore: 21, opponentScore: 38 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, note: "BYE" },
+      { week: 16, opponent: "Westeros", location: "vs", neutral: true, title: "Cure Bowl", round: "bowl-w1" },
     ],
   },
   {
@@ -236,6 +240,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Ohio", location: "vs", teamScore: 24, opponentScore: 10 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "New Glarus", location: "at", neutral: true, title: "MAC Championship", round: "ccg", teamScore: 10, opponentScore: 32 },
+      { week: 16, opponent: "New Mexico", location: "at", neutral: true, title: "Arizona Bowl", round: "bowl-w1" },
     ],
   },
 
@@ -260,6 +265,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Wawa University", location: "at", teamScore: 61, opponentScore: 22 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "Westeros", location: "vs", neutral: true, title: "C-USA Championship", round: "ccg", teamScore: 17, opponentScore: 7 },
+      { week: 16, opponent: "Arkansas State", location: "at", neutral: true, title: "New Orleans Bowl", round: "bowl-w1" },
     ],
   },
   {
@@ -304,6 +310,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Sam Houston", location: "at", teamScore: 16, opponentScore: 6 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "Patriot Tech", location: "at", neutral: true, title: "C-USA Championship", round: "ccg", teamScore: 7, opponentScore: 17 },
+      { week: 16, opponent: "Minneapolis", location: "at", neutral: true, title: "Cure Bowl", round: "bowl-w1" },
     ],
   },
 ];
