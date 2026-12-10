@@ -346,4 +346,17 @@ const HEISMAN = [
         stats: [["PASS YDS", 3817], ["PASS TD", 25], ["PASS COMP %", 68], ["PASS INT", 9], ["RUSH ATT", 146], ["RUSH YDS", 505]] },
     ],
   },
+  {
+    week: 16,
+    players: [
+      { rank: 1, name: "Jake Fette", pos: "QB", team: "Texas A&M", year: "SO (RS)", number: 16, archetype: "Pure Runner", ovr: 90, height: "6'1\"", weight: 201, hometown: "El Paso, TX",
+        stats: [["PASS YDS", 3839], ["PASS TD", 32], ["PASS COMP %", 71], ["PASS INT", 6], ["RUSH ATT", 134], ["RUSH YDS", 814]] },
+      { rank: 2, name: "Connor Salmin", pos: "WR", team: "Dillon", year: "SO (RS)", number: 6, archetype: "Gadget", ovr: 88, height: "6'1\"", weight: 195, hometown: "Winchester, VA",
+        stats: [["CATCHES", 97], ["REC YDS", 1418], ["REC TD", 16], ["LONG REC", 87], ["REC YAC", 806], ["DROPS", 2]] },
+      { rank: 3, name: "Quincy Porter", pos: "WR", team: "Miami", year: "JR (RS)", number: 80, archetype: "Contested Specialist", ovr: 92, height: "6'4\"", weight: 213, hometown: "Cherry Hill, NJ",
+        stats: [["CATCHES", 88], ["REC YDS", 1371], ["REC TD", 16], ["LONG REC", 84], ["REC YAC", 587], ["DROPS", 4]] },
+      { rank: 4, name: "Grant Lawless", pos: "QB", team: "Clemson", year: "SO (RS)", number: 11, archetype: "Pure Runner", ovr: 93, height: "6'4\"", weight: 200, hometown: "Wendell, NC",
+        stats: [["PASS YDS", 3596], ["PASS TD", 29], ["PASS COMP %", 65], ["PASS INT", 8], ["RUSH ATT", 159], ["RUSH YDS", 701]] },
+    ],
+  },
 ];
