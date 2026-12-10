@@ -332,4 +332,25 @@ const CFP_BRACKET = [
       site: "Tampa, FL",
     },
   },
+  {
+    week: 14,
+    projected: true,
+    seeds: [
+      { seed:  1, team: "Wisconsin", record: "12-0", auto: true },
+      { seed:  2, team: "James Madison", record: "11-1" },
+      { seed:  3, team: "Mississippi State", record: "12-0", auto: true },
+      { seed:  4, team: "Rutgers", record: "12-0" },
+      { seed:  5, team: "Oklahoma", record: "11-1" },
+      { seed:  6, team: "Colorado", record: "12-0", auto: true },
+      { seed:  7, team: "Oregon State", record: "11-1" },
+      { seed:  8, team: "Georgia Tech", record: "12-0" },
+      { seed:  9, team: "Oklahoma State", record: "12-0" },
+      { seed: 10, team: "California", record: "11-1", auto: true },
+      { seed: 11, team: "Clemson", record: "9-3" },
+      { seed: 12, team: "Boise State", record: "11-1", auto: true },
+    ],
+    bowls: {
+      qf: ["Cotton Bowl", "Rose Bowl", "Sugar Bowl", "Orange Bowl"],
+    },
+  },
 ];
