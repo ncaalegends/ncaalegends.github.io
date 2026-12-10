@@ -116,7 +116,7 @@ const TEAM_SCHEDULES = [
       { week: 12, opponent: "Dillon", location: "at", teamScore: 31, opponentScore: 13 },
       { week: 13, opponent: "UConn", location: "vs", teamScore: 28, opponentScore: 14 },
       { week: 14, note: "Army-Navy Week" },
-      { week: 15, opponent: "Dillon", location: "vs", neutral: true, title: "Sun Belt Championship", round: "ccg" },
+      { week: 15, opponent: "Dillon", location: "vs", neutral: true, title: "Sun Belt Championship", round: "ccg", teamScore: 24, opponentScore: 19 },
     ],
   },
   {
@@ -167,7 +167,7 @@ const TEAM_SCHEDULES = [
       { week: 12, opponent: "Baldwin Wallace", location: "vs", teamScore: 13, opponentScore: 31 },
       { week: 13, opponent: "Appalachian State", location: "vs", teamScore: 32, opponentScore: 31 },
       { week: 14, note: "Army-Navy Week" },
-      { week: 15, opponent: "Baldwin Wallace", location: "at", neutral: true, title: "Sun Belt Championship", round: "ccg" },
+      { week: 15, opponent: "Baldwin Wallace", location: "at", neutral: true, title: "Sun Belt Championship", round: "ccg", teamScore: 19, opponentScore: 24 },
     ],
   },
 
@@ -213,7 +213,7 @@ const TEAM_SCHEDULES = [
       { week: 12, opponent: "Sacramento State", location: "vs", teamScore: 43, opponentScore: 14 },
       { week: 13, opponent: "Minneapolis", location: "vs", teamScore: 38, opponentScore: 21 },
       { week: 14, note: "Army-Navy Week" },
-      { week: 15, opponent: "North Shore", location: "vs", neutral: true, title: "MAC Championship", round: "ccg" },
+      { week: 15, opponent: "North Shore", location: "vs", neutral: true, title: "MAC Championship", round: "ccg", teamScore: 32, opponentScore: 10 },
     ],
   },
   {
@@ -235,7 +235,7 @@ const TEAM_SCHEDULES = [
       { week: 12, opponent: "Miami University", location: "vs", teamScore: 42, opponentScore: 17 },
       { week: 13, opponent: "Ohio", location: "vs", teamScore: 24, opponentScore: 10 },
       { week: 14, note: "Army-Navy Week" },
-      { week: 15, opponent: "New Glarus", location: "at", neutral: true, title: "MAC Championship", round: "ccg" },
+      { week: 15, opponent: "New Glarus", location: "at", neutral: true, title: "MAC Championship", round: "ccg", teamScore: 10, opponentScore: 32 },
     ],
   },
 
