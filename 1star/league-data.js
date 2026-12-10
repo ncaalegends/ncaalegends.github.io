@@ -48,10 +48,10 @@ const SEASON = {
   // main/league-data.js — it governs the seasons/<year>/ archive.
   year: 2028,
 
-  currentWeek: 15,
-  statusLine: "WEEK 15 (CHAMPIONSHIPS)",
-  nextAdvanceAt: "2026-12-10T23:00:00-05:00",
-  nextAdvance: "Thursday, December 10th - 11:00 PM EST",
+  currentWeek: 16,
+  statusLine: "BOWL WEEK 1 (CFP FIRST ROUND)",
+  nextAdvanceAt: "2026-12-12T23:00:00-05:00",
+  nextAdvance: "Saturday, December 12th - 11:00 PM EST",
 };
 
 /* ------------------------------------------------------------
