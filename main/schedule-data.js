@@ -107,7 +107,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "UCF", location: "vs", stadium: "Amon G. Carter Stadium", teamScore: 63, opponentScore: 14 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "West Virginia", location: "at", neutral: true, title: "Big 12 Championship", round: "ccg", teamScore: 41, opponentScore: 46 },
-      { week: 16, opponent: "Boise State", location: "vs", neutral: true, title: "Alamo Bowl", round: "bowl-w1" },
+      { week: 16, opponent: "Boise State", location: "vs", neutral: true, title: "Alamo Bowl", round: "bowl-w1", teamScore: 52, opponentScore: 31 },
     ],
   },
   {
@@ -130,7 +130,8 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "South Carolina", location: "vs", stadium: "Clemson Memorial Stadium", teamScore: 61, opponentScore: 13 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "California", location: "vs", neutral: true, title: "ACC Championship", round: "ccg", teamScore: 12, opponentScore: 28 },
-      { week: 16, opponent: "Michigan", location: "vs", stadium: "Clemson Memorial Stadium", round: "cfp-r1" },
+      { week: 16, opponent: "Michigan", location: "vs", stadium: "Clemson Memorial Stadium", round: "cfp-r1", teamScore: 49, opponentScore: 28 },
+      { week: 17, opponent: "UCLA", location: "at", neutral: true, title: "Orange", round: "cfp-qf" },
     ],
   },
   {
@@ -265,6 +266,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Texas A&M", location: "at", stadium: "Kyle Field", teamScore: 55, opponentScore: 7 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "LSU", location: "vs", neutral: true, title: "SEC Championship", round: "ccg", teamScore: 28, opponentScore: 14 },
+      { week: 17, opponent: "LSU", location: "vs", neutral: true, title: "Sugar", round: "cfp-qf" },
     ],
   },
   {
@@ -309,7 +311,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Georgia Tech", location: "vs", stadium: "Sanford Stadium", teamScore: 45, opponentScore: 13 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, note: "BYE" },
-      { week: 16, opponent: "LSU", location: "at", stadium: "Tiger Stadium", round: "cfp-r1" },
+      { week: 16, opponent: "LSU", location: "at", stadium: "Tiger Stadium", round: "cfp-r1", teamScore: 21, opponentScore: 42 },
     ],
   },
   {
@@ -332,7 +334,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Ohio State", location: "at", stadium: "Ohio Stadium", teamScore: 24, opponentScore: 27 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "Ohio State", location: "at", neutral: true, title: "Big Ten Championship", round: "ccg", teamScore: 21, opponentScore: 42 },
-      { week: 16, opponent: "Clemson", location: "at", stadium: "Clemson Memorial Stadium", round: "cfp-r1" },
+      { week: 16, opponent: "Clemson", location: "at", stadium: "Clemson Memorial Stadium", round: "cfp-r1", teamScore: 28, opponentScore: 49 },
     ],
   },
   {
@@ -378,7 +380,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Kansas State", location: "vs", stadium: "Folsom Field", teamScore: 34, opponentScore: 26 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, note: "BYE" },
-      { week: 16, opponent: "Louisville", location: "at", neutral: true, title: "Pop-Tarts Bowl", round: "bowl-w1" },
+      { week: 16, opponent: "Louisville", location: "at", neutral: true, title: "Pop-Tarts Bowl", round: "bowl-w1", teamScore: 56, opponentScore: 24 },
     ],
   },
   {
@@ -424,6 +426,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Penn State", location: "at", stadium: "West Shore Home Field at Beaver Stadium", teamScore: 35, opponentScore: 10 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, note: "BYE" },
+      { week: 17, opponent: "Clemson", location: "vs", neutral: true, title: "Orange", round: "cfp-qf" },
     ],
   },
   {
@@ -469,7 +472,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "USC", location: "at", stadium: "Los Angeles Memorial Coliseum", teamScore: 31, opponentScore: 10 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, note: "No conference championship (Independent)" },
-      { week: 16, opponent: "Florida Atlantic", location: "vs", neutral: true, title: "Military Bowl", round: "bowl-w1" },
+      { week: 16, opponent: "Florida Atlantic", location: "vs", neutral: true, title: "Military Bowl", round: "bowl-w1", teamScore: 42, opponentScore: 0 },
     ],
   },
   {
@@ -536,7 +539,8 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Oklahoma", location: "vs", stadium: "Tiger Stadium", teamScore: 29, opponentScore: 28 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "Texas", location: "at", neutral: true, title: "SEC Championship", round: "ccg", teamScore: 14, opponentScore: 28 },
-      { week: 16, opponent: "Georgia", location: "vs", stadium: "Tiger Stadium", round: "cfp-r1" },
+      { week: 16, opponent: "Georgia", location: "vs", stadium: "Tiger Stadium", round: "cfp-r1", teamScore: 42, opponentScore: 21 },
+      { week: 17, opponent: "Texas", location: "at", neutral: true, title: "Sugar", round: "cfp-qf" },
     ],
   },
   {
