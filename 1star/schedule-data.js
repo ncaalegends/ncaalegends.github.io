@@ -265,7 +265,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Wawa University", location: "at", teamScore: 61, opponentScore: 22 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "Westeros", location: "vs", neutral: true, title: "C-USA Championship", round: "ccg", teamScore: 17, opponentScore: 7 },
-      { week: 16, opponent: "Arkansas State", location: "at", neutral: true, title: "New Orleans Bowl", round: "bowl-w1" },
+      { week: 16, opponent: "Arkansas State", location: "at", neutral: true, title: "New Orleans Bowl", round: "bowl-w1", teamScore: 27, opponentScore: 7 },
     ],
   },
   {
