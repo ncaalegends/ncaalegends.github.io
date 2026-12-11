@@ -98,7 +98,7 @@ const TEAM_SCHEDULES = [
       { week: 12, opponent: "Stanford", location: "vs", stadium: "California Memorial Stadium", teamScore: 31, opponentScore: 14 },
       { week: 13, opponent: "Miami", location: "vs", stadium: "California Memorial Stadium", teamScore: 37, opponentScore: 21 },
       { week: 14, note: "Army-Navy Week" },
-      { week: 15, opponent: "Georgia Tech", location: "vs", neutral: true, title: "ACC Championship", round: "ccg" },
+      { week: 15, opponent: "Georgia Tech", location: "vs", neutral: true, title: "ACC Championship", round: "ccg", teamScore: 9, opponentScore: 24 },
     ],
   },
   {
@@ -143,7 +143,7 @@ const TEAM_SCHEDULES = [
       { week: 12, opponent: "Wake Forest", location: "at", stadium: "Allegacy Federal Credit Union Stadium", teamScore: 62, opponentScore: 27 },
       { week: 13, opponent: "Georgia", location: "at", stadium: "Sanford Stadium", teamScore: 24, opponentScore: 21 },
       { week: 14, note: "Army-Navy Week" },
-      { week: 15, opponent: "California", location: "at", neutral: true, title: "ACC Championship", round: "ccg" },
+      { week: 15, opponent: "California", location: "at", neutral: true, title: "ACC Championship", round: "ccg", teamScore: 24, opponentScore: 9 },
     ],
   },
   {
@@ -430,7 +430,7 @@ const TEAM_SCHEDULES = [
       { week: 12, opponent: "Charlotte", location: "vs", stadium: "Davis Wade Stadium", teamScore: 24, opponentScore: 21, sim: true },
       { week: 13, opponent: "Ole Miss", location: "at", stadium: "Vaught-Hemingway Stadium", teamScore: 28, opponentScore: 7 },
       { week: 14, note: "Army-Navy Week" },
-      { week: 15, opponent: "Oklahoma", location: "vs", neutral: true, title: "SEC Championship", round: "ccg" },
+      { week: 15, opponent: "Oklahoma", location: "vs", neutral: true, title: "SEC Championship", round: "ccg", teamScore: 24, opponentScore: 10 },
     ],
   },
   {
