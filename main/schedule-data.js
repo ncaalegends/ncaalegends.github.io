@@ -85,6 +85,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "NC State", location: "at", stadium: "Carter-Finley Stadium", teamScore: 59, opponentScore: 23 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "Clemson", location: "at", neutral: true, title: "ACC Championship", round: "ccg", teamScore: 28, opponentScore: 12 },
+      { week: 17, opponent: "West Virginia", location: "vs", neutral: true, title: "Cotton", round: "cfp-qf" },
     ],
   },
   {
@@ -154,7 +155,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Florida State", location: "at", stadium: "Doak Campbell Stadium", teamScore: 33, opponentScore: 21 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, note: "BYE" },
-      { week: 16, opponent: "Eastern Michigan", location: "vs", neutral: true, title: "Las Vegas Bowl", round: "bowl-w1" },
+      { week: 16, opponent: "Eastern Michigan", location: "vs", neutral: true, title: "Las Vegas Bowl", round: "bowl-w1", teamScore: 44, opponentScore: 10 },
     ],
   },
   {
@@ -177,7 +178,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Rutgers", location: "vs", stadium: "Autzen Stadium", teamScore: 58, opponentScore: 24 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, note: "BYE" },
-      { week: 16, opponent: "Wake Forest", location: "vs", stadium: "Autzen Stadium", round: "cfp-r1" },
+      { week: 16, opponent: "Wake Forest", location: "vs", stadium: "Autzen Stadium", round: "cfp-r1", teamScore: 14, opponentScore: 27 },
     ],
   },
   {
@@ -244,6 +245,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Michigan", location: "vs", stadium: "Ohio Stadium", teamScore: 27, opponentScore: 24 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "Michigan", location: "vs", neutral: true, title: "Big Ten Championship", round: "ccg", teamScore: 42, opponentScore: 21 },
+      { week: 17, opponent: "Wake Forest", location: "vs", neutral: true, title: "Rose", round: "cfp-qf" },
     ],
   },
   {
@@ -357,7 +359,8 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Kansas", location: "vs", stadium: "Milan Puskar Stadium", teamScore: 49, opponentScore: 28 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "TCU", location: "vs", neutral: true, title: "Big 12 Championship", round: "ccg", teamScore: 46, opponentScore: 41 },
-      { week: 16, opponent: "Wyoming", location: "vs", stadium: "Milan Puskar Stadium", round: "cfp-r1" },
+      { week: 16, opponent: "Wyoming", location: "vs", stadium: "Milan Puskar Stadium", round: "cfp-r1", teamScore: 35, opponentScore: 28 },
+      { week: 17, opponent: "California", location: "at", neutral: true, title: "Cotton", round: "cfp-qf" },
     ],
   },
   {
@@ -403,7 +406,8 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "UConn", location: "vs", stadium: "Allegacy Federal Credit Union Stadium", teamScore: 35, opponentScore: 10 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, note: "BYE" },
-      { week: 16, opponent: "Oregon", location: "at", stadium: "Autzen Stadium", round: "cfp-r1" },
+      { week: 16, opponent: "Oregon", location: "at", stadium: "Autzen Stadium", round: "cfp-r1", teamScore: 27, opponentScore: 14 },
+      { week: 17, opponent: "Ohio State", location: "at", neutral: true, title: "Rose", round: "cfp-qf" },
     ],
   },
   {
