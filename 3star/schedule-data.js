@@ -248,7 +248,7 @@ const TEAM_SCHEDULES = [
       { week: 12, opponent: "Northwestern", location: "vs", stadium: "SHI Stadium", teamScore: 21, opponentScore: 14 },
       { week: 13, note: "BYE" },
       { week: 14, note: "Army-Navy Week" },
-      { week: 15, opponent: "Wisconsin", location: "at", neutral: true, title: "Big Ten Championship", round: "ccg" },
+      { week: 15, opponent: "Wisconsin", location: "at", neutral: true, title: "Big Ten Championship", round: "ccg", teamScore: 49, opponentScore: 28 },
     ],
   },
   {
@@ -270,7 +270,7 @@ const TEAM_SCHEDULES = [
       { week: 12, opponent: "Nebraska", location: "vs", stadium: "Camp Randall Stadium", teamScore: 49, opponentScore: 24 },
       { week: 13, opponent: "Minnesota", location: "vs", stadium: "Camp Randall Stadium", teamScore: 58, opponentScore: 7 },
       { week: 14, note: "Army-Navy Week" },
-      { week: 15, opponent: "Rutgers", location: "vs", neutral: true, title: "Big Ten Championship", round: "ccg" },
+      { week: 15, opponent: "Rutgers", location: "vs", neutral: true, title: "Big Ten Championship", round: "ccg", teamScore: 28, opponentScore: 49 },
     ],
   },
 
