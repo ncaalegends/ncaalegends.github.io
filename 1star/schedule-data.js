@@ -147,7 +147,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Dillon", location: "at", teamScore: 31, opponentScore: 32 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, note: "BYE" },
-      { week: 16, opponent: "New Mexico State", location: "vs", neutral: true, title: "Boca Raton Bowl", round: "bowl-w1" },
+      { week: 16, opponent: "New Mexico State", location: "vs", neutral: true, title: "Boca Raton Bowl", round: "bowl-w1", teamScore: 42, opponentScore: 14 },
     ],
   },
   {
@@ -240,7 +240,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Ohio", location: "vs", teamScore: 24, opponentScore: 10 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "New Glarus", location: "at", neutral: true, title: "MAC Championship", round: "ccg", teamScore: 10, opponentScore: 32 },
-      { week: 16, opponent: "New Mexico", location: "at", neutral: true, title: "Arizona Bowl", round: "bowl-w1" },
+      { week: 16, opponent: "New Mexico", location: "at", neutral: true, title: "Arizona Bowl", round: "bowl-w1", teamScore: 38, opponentScore: 18 },
     ],
   },
 
