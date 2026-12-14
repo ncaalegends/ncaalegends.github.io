@@ -99,6 +99,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Miami", location: "vs", stadium: "California Memorial Stadium", teamScore: 37, opponentScore: 21 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "Georgia Tech", location: "vs", neutral: true, title: "ACC Championship", round: "ccg", teamScore: 9, opponentScore: 24 },
+      { week: 16, opponent: "Georgia Tech", location: "at", stadium: "Bobby Dodd Stadium", round: "cfp-r1", teamScore: 3, opponentScore: 30 },
     ],
   },
   {
@@ -144,6 +145,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Georgia", location: "at", stadium: "Sanford Stadium", teamScore: 24, opponentScore: 21 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "California", location: "at", neutral: true, title: "ACC Championship", round: "ccg", teamScore: 24, opponentScore: 9 },
+      { week: 16, opponent: "California", location: "vs", stadium: "Bobby Dodd Stadium", round: "cfp-r1", teamScore: 30, opponentScore: 3 },
     ],
   },
   {
@@ -224,6 +226,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "North Dakota State", location: "vs", stadium: "Reser Stadium", teamScore: 30, opponentScore: 16 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, note: "BYE" },
+      { week: 16, opponent: "Clemson", location: "vs", stadium: "Reser Stadium", round: "cfp-r1", teamScore: 49, opponentScore: 14 },
     ],
   },
   {
@@ -316,7 +319,8 @@ const TEAM_SCHEDULES = [
       { week: 12, opponent: "UTEP", location: "vs", stadium: "Folsom Field", teamScore: 38, opponentScore: 24 },
       { week: 13, opponent: "UCF", location: "at", stadium: "Acrisure Bounce House", teamScore: 28, opponentScore: 0 },
       { week: 14, note: "Army-Navy Week" },
-      { week: 15, opponent: "Oklahoma State", location: "vs", neutral: true, title: "Big 12 Championship", round: "ccg" },
+      { week: 15, opponent: "Oklahoma State", location: "vs", neutral: true, title: "Big 12 Championship", round: "ccg", teamScore: 22, opponentScore: 15 },
+      { week: 16, opponent: "Boise State", location: "vs", stadium: "Folsom Field", round: "cfp-r1", teamScore: 35, opponentScore: 7 },
     ],
   },
   {
@@ -360,7 +364,8 @@ const TEAM_SCHEDULES = [
       { week: 12, opponent: "Arizona", location: "at", stadium: "Casino Del Sol Stadium", teamScore: 45, opponentScore: 0 },
       { week: 13, opponent: "Iowa State", location: "vs", stadium: "Boone Pickens Stadium", teamScore: 24, opponentScore: 21, sim: true },
       { week: 14, note: "Army-Navy Week" },
-      { week: 15, opponent: "Colorado", location: "at", neutral: true, title: "Big 12 Championship", round: "ccg" },
+      { week: 15, opponent: "Colorado", location: "at", neutral: true, title: "Big 12 Championship", round: "ccg", teamScore: 15, opponentScore: 22 },
+      { week: 16, opponent: "Oklahoma", location: "at", round: "cfp-r1" },
     ],
   },
 
