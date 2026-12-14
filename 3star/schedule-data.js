@@ -365,7 +365,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Iowa State", location: "vs", stadium: "Boone Pickens Stadium", teamScore: 24, opponentScore: 21, sim: true },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "Colorado", location: "at", neutral: true, title: "Big 12 Championship", round: "ccg", teamScore: 15, opponentScore: 22 },
-      { week: 16, opponent: "Oklahoma", location: "at", round: "cfp-r1" },
+      { week: 16, opponent: "Oklahoma", location: "at", round: "cfp-r1", teamScore: 35, opponentScore: 28 },
     ],
   },
 
