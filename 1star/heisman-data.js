@@ -21,6 +21,12 @@
    The tool checks for exactly four players, ranks 1-4, known team
    names, and refuses to overwrite a week that's already here.
 
+   THE WINNER
+   In Bowl Week 1 the screen's title changes from "Heisman Watchlist"
+   to "Heisman Winner". That week's block carries `winner: true`
+   (node tools/heisman.js --week N --winner ...) and its rank-1
+   player is the winner. Go by the title, not the week number.
+
    Player shape:
      { rank, name, pos, team, year, number, archetype, ovr, height,
        weight, hometown, stats }
@@ -348,6 +354,7 @@ const HEISMAN = [
   },
   {
     week: 16,
+    winner: true,
     players: [
       { rank: 1, name: "Jake Fette", pos: "QB", team: "Texas A&M", year: "SO (RS)", number: 16, archetype: "Pure Runner", ovr: 90, height: "6'1\"", weight: 201, hometown: "El Paso, TX",
         stats: [["PASS YDS", 3839], ["PASS TD", 32], ["PASS COMP %", 71], ["PASS INT", 6], ["RUSH ATT", 134], ["RUSH YDS", 814]] },

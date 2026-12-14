@@ -66,6 +66,23 @@ week for the same reason. The `title` on the schedule row is where they land.
 
 As always: the tools edit files and stop. Don't commit or push.
 
+## Heisman screenshots — watch the title
+
+The Heisman screen's title is "Heisman Watchlist" all season. When it
+reads **"Heisman Winner"** (Bowl Week 1), the award has been announced:
+upload that screen with `--winner`
+(`node tools/heisman.js --week N --winner --file watch.json`). That
+flag is the only thing that crowns a winner on the site — the list
+highlight and the roster-card badge both key off it, not the week
+number. Rank 1 on that screen is the winner.
+
+What the winner screen actually looks like (3star, 2028): the page
+header still says "<year> HEISMAN WATCH", but the gold banner over the
+list reads **"<year> HEISMAN TROPHY"**, CHANGE is "---" for every row,
+and there is no SEASON STATS panel — so `stats: []` for all four, and
+only the highlighted player's card fields are on screen. That banner
+is the tell.
+
 ## The rollover (end of the offseason hold)
 
 Ending a season is **Advance to Preseason** on the admin page. It only

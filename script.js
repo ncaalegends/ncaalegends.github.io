@@ -1472,6 +1472,24 @@ const heismanWeeksShown = () =>
   [...HEISMAN_BY_WEEK.keys()].filter((w) => w <= currentSeasonWeek()).sort((a, b) => a - b);
 let HEISMAN_WEEK = null; // the week the reader picked; null = newest
 
+/* THE WINNER
+   The game announces the Heisman in Bowl Week 1, and you can tell
+   from the screen itself: its title changes from "Heisman Watchlist"
+   to "Heisman Winner". A snapshot captured off that screen carries
+   `winner: true` (tools/heisman.js --winner), and its rank-1 player
+   is the winner. The flag is the only trigger — never the week
+   number — so a list captured before the announcement can't crown
+   anyone. The first flagged week the season has reached wins.
+   Returns { player, week } or null. */
+function heismanWinner() {
+  const week = heismanWeeksShown().find((w) => HEISMAN_BY_WEEK.get(w).winner === true);
+  if (week == null) return null;
+  const player = (HEISMAN_BY_WEEK.get(week).players || []).find((x) => Number(x.rank) === 1);
+  return player ? { player, week } : null;
+}
+const isHeismanWinner = (p, week, win = heismanWinner()) =>
+  !!win && week >= win.week && heismanKey(p.name) === heismanKey(win.player.name);
+
 function heismanPrevWeek(week) {
   const earlier = heismanWeeksShown().filter((w) => w < week);
   return earlier.length ? earlier[earlier.length - 1] : null;
@@ -1510,11 +1528,12 @@ function heismanTeamHtml(team, week) {
     ${coach ? `<span class="t25-coach">${esc(coach)}</span>` : ""}`;
 }
 
-function heismanRowHtml(p, week) {
+function heismanRowHtml(p, week, win) {
   const coach = isLeagueTeam(p.team, week) ? coachFor(p.team, week) : "";
   const color = coach ? colorFor(p.team, week) : "";
+  const won = isHeismanWinner(p, week, win);
   return `
-    <li class="hw-card${coach ? " is-coach" : ""}"${color ? ` style="--team:${esc(color)}"` : ""}>
+    <li class="hw-card${coach ? " is-coach" : ""}${won ? " is-winner" : ""}"${color ? ` style="--team:${esc(color)}"` : ""}>
       <div class="hw-top">
         <span class="hw-rank">${esc(p.rank)}</span>
         <div class="hw-who">
@@ -1527,7 +1546,7 @@ function heismanRowHtml(p, week) {
           </div>
           <div class="hw-line hw-teamline">${heismanTeamHtml(p.team, week)}</div>
         </div>
-        <span class="hw-trend">${heismanMoveHtml(p, week)}</span>
+        <span class="hw-trend">${won ? `<span class="hw-win-chip">Heisman winner</span>` : heismanMoveHtml(p, week)}</span>
       </div>
       ${heismanStatsHtml(p.stats)}
     </li>`;
@@ -1546,7 +1565,17 @@ function renderHeisman() {
   const week = weeks.includes(HEISMAN_WEEK) ? HEISMAN_WEEK : weeks[weeks.length - 1];
   const players = [...HEISMAN_BY_WEEK.get(week).players].sort((a, b) => Number(a.rank) - Number(b.rank));
 
-  setText(document.getElementById("heisman-week-label"), `WEEK ${week}`);
+  /* From the announcement on, the section stops being a watch list:
+     the title says so and the winner's card is lifted. Picking an
+     earlier week puts the watch list back exactly as it was. */
+  const win = heismanWinner();
+  const decided = !!win && week >= win.week;
+  setText(document.getElementById("heisman-title"), decided ? "Heisman Winner" : "Heisman Watch");
+  setText(
+    document.getElementById("heisman-week-label"),
+    week > REGULAR_FINAL_WEEK ? `BOWL WEEK ${week - REGULAR_FINAL_WEEK}` : `WEEK ${week}`
+  );
+  wrap.classList.toggle("is-decided", decided);
   const picker = document.getElementById("heisman-weeks");
   if (picker) {
     picker.innerHTML =
@@ -1559,7 +1588,7 @@ function renderHeisman() {
             .join("")
         : "";
   }
-  list.innerHTML = players.map((p) => heismanRowHtml(p, week)).join("");
+  list.innerHTML = players.map((p) => heismanRowHtml(p, week, win)).join("");
   wrap.hidden = false;
 }
 
@@ -1662,7 +1691,9 @@ function heismanHistoryHtml(key) {
         ${teamLogoSrc(latest.team) ? `<img src="${esc(teamLogoSrc(latest.team))}" alt="" loading="lazy" onerror="this.remove()">` : ""}
       </span>
       <div class="cm-id">
-        <p class="hm-meta"><span class="hw-pos">${esc(latest.pos)}</span> ${esc(meta.join(" · "))}</p>
+        <p class="hm-meta"><span class="hw-pos">${esc(latest.pos)}</span> ${esc(meta.join(" · "))}${
+          heismanWinner() && heismanKey(heismanWinner().player.name) === key ? ` <span class="hw-win-chip">Heisman winner</span>` : ""
+        }</p>
         <h2 class="cm-team" id="hm-title">${esc(latest.name)}</h2>
         <p class="cm-coach">${esc(latest.team)}${coach ? ` · ${esc(coach)}` : ""}${body.length ? ` · ${esc(body.join(" · "))}` : ""}</p>
       </div>
@@ -2224,6 +2255,10 @@ function renderRoster() {
   if (!grid) return;
 
   const sorted = [...ROSTER].sort((a, b) => a.team.localeCompare(b.team));
+  /* The Heisman badge goes on the card of the coached team whose
+     player won it — a CPU winner gets the list highlight only. */
+  const win = heismanWinner();
+  const heismanEntry = win && isLeagueTeam(win.player.team) ? rosterEntryFor(win.player.team) : null;
 
   grid.innerHTML = sorted
     .map((c) => {
@@ -2256,6 +2291,9 @@ function renderRoster() {
         <div class="r-meta">
           ${c.conference ? `<span class="r-conf">${esc(c.conference)}</span>` : ""}
           ${live ? `<span class="live-badge"><span class="live-dot"></span>LIVE</span>` : ""}
+          ${heismanEntry === c
+            ? `<span class="heisman-badge" title="${esc(`${win.player.name}, ${win.player.pos} — Heisman Trophy winner`)}">HEISMAN<span class="hb-name">${esc(win.player.name)}</span></span>`
+            : ""}
         </div>
         ${
           url

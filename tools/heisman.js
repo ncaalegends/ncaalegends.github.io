@@ -37,6 +37,12 @@
 
    FLAGS
      --week N        the week this snapshot is for, 0-19. Required.
+     --winner        the screen's title read "Heisman Winner" rather
+                     than "Heisman Watchlist" — the award has been
+                     announced (Bowl Week 1). Writes `winner: true` on
+                     the week; the site crowns its rank-1 player and
+                     badges his team's roster card. Go by the title on
+                     the screenshot, not the week number.
      --league SLUG   main (default), 3star, 1star.
      --dry-run       check and print, write nothing.
      --allow-new     accept a team name the league has never seen,
@@ -151,7 +157,7 @@ function lit(v) {
   return typeof v === "number" ? String(v) : JSON.stringify(String(v));
 }
 
-function renderBlock(week, players) {
+function renderBlock(week, players, winner) {
   const rows = [...players]
     .sort((a, b) => a.rank - b.rank)
     .map((p) => {
@@ -175,7 +181,7 @@ function renderBlock(week, players) {
       return `      { ${head},\n        stats: [${pairs(p.stats)}]${log} },`;
     })
     .join("\n");
-  return [`  {`, `    week: ${week},`, `    players: [`, rows, `    ],`, `  },`].join("\n");
+  return [`  {`, `    week: ${week},`, ...(winner ? [`    winner: true,`] : []), `    players: [`, rows, `    ],`, `  },`].join("\n");
 }
 
 function openArray(lines, file) {
@@ -272,7 +278,12 @@ function main() {
     die(`Week ${week} Heisman Watch has team names to check — nothing written.\n\n    - ${lines.join("\n    - ")}\n\n  Check the spelling against the screen, then re-run with --allow-new if it's right.`);
   }
 
-  console.log(`\n  ${league.label} — Week ${week} Heisman Watch\n`);
+  const winner = args.flags.has("winner");
+  if (winner) {
+    const other = (data.HEISMAN || []).find((w) => w.winner === true && Number(w.week) !== week);
+    if (other) die(`week ${other.week} is already marked as the Heisman Winner screen. There's one winner a season — check which screenshot really says "Heisman Winner".`);
+  }
+  console.log(`\n  ${league.label} — Week ${week} ${winner ? "Heisman Winner" : "Heisman Watch"}\n`);
   movement(players, data, week).forEach((l) => console.log(l));
   console.log("");
 
@@ -280,9 +291,13 @@ function main() {
     console.log(`  --dry-run: nothing written.\n`);
     return;
   }
-  const at = insertBlock(file, week, renderBlock(week, players), existing);
+  const at = insertBlock(file, week, renderBlock(week, players, winner), existing);
   console.log(`  Written to ${league.dir}/heisman-data.js at line ${at}.\n`);
   console.log(`  It shows on the Top 25 tab once the season is at week ${week} or later.\n`);
+  if (winner) {
+    const top = players.find((p) => Number(p.rank) === 1);
+    console.log(`  Heisman winner: ${top.name} (${top.team}).\n`);
+  }
 }
 
 if (require.main === module) main();

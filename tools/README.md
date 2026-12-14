@@ -558,6 +558,20 @@ The six the screen shows, in order — QB: `PASS YDS`, `PASS TD`,
 `PASS COMP %`, `PASS INT`, `RUSH ATT`, `RUSH YDS`. WR: `CATCHES`,
 `REC YDS`, `REC TD`, `LONG REC`, `REC YAC`, `DROPS`.
 
+**The winner.** In Bowl Week 1 the screen's title changes from
+"Heisman Watchlist" to "Heisman Winner". Upload that screen with
+`--winner`:
+
+```
+node tools/heisman.js --week 16 --winner --file watch.json
+```
+
+It writes `winner: true` on the week; the site retitles the section
+"Heisman Winner", lifts the rank-1 card, and puts a Heisman badge on
+his team's roster card if a coach runs it. Go by the title on the
+screenshot, never the week number. It refuses a second winner week in
+the same season.
+
 It refuses a week that already exists (`--force` overwrites, only on
 request), checks team spellings the way `top25.js` does (`--allow-new`
 after checking the screen), and prints each player's movement from

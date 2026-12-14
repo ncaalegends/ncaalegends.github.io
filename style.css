@@ -1545,6 +1545,28 @@ main {
    .r-conf on purpose — it appears and disappears while the page
    is open, and matching the chip means no reflow when it does.
    ------------------------------------------------------------ */
+/* HEISMAN BADGE — on the winning team's roster card from Bowl Week 1.
+   Same height and type as .r-conf / .live-badge so the meta row
+   doesn't jump; trophy-gold chip as on the Heisman list. */
+.heisman-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #412402;
+  background: #fac775;
+  padding: 2px 7px;
+}
+.heisman-badge .hb-name {
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  padding-left: 6px;
+  border-left: 1px solid currentColor;
+}
+
 .live-badge {
   display: inline-flex;
   align-items: center;
@@ -3642,6 +3664,35 @@ span.hw-name { cursor: default; }
 .hw-team { color: var(--chalk); font-weight: 600; }
 .hw-teamline .t25-coach { margin-top: 0; }
 .hw-trend { text-align: right; min-width: 40px; }
+
+/* --- the winner, from Bowl Week 1 on ---
+   Trophy gold, fixed rather than the league accent: --gold is blue
+   or orange in the other leagues, and the award should read as the
+   same award everywhere. Same chip colours as .cm-ach-nat on the
+   coach card, dark text on the light chip per the contrast rule. */
+.hw-card.is-winner {
+  border-color: #fac775;
+  border-left: 6px solid #fac775;
+  background: linear-gradient(90deg, rgba(250, 199, 117, 0.14), var(--navy) 55%);
+}
+.hw-card.is-winner .hw-rank { color: #fac775; }
+.hw-card.is-winner .hw-name { font-size: 1.45rem; }
+.hw-card.is-winner .hw-stat { background: transparent; }
+.hw-card.is-winner .hw-stats { background: rgba(250, 199, 117, 0.18); }
+/* The rest of the final list steps back so the winner carries it. */
+.heisman-wrap.is-decided .hw-card:not(.is-winner) { opacity: 0.78; }
+.hw-win-chip {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  background: #fac775;
+  color: #412402;
+  padding: 3px 8px;
+}
 
 /* Hairlines come from a 1px gap over a --line background, so the
    dividers stay right however the cells wrap. Six across on wide

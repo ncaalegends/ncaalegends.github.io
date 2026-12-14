@@ -21,6 +21,12 @@
    The tool checks for exactly four players, ranks 1-4, known team
    names, and refuses to overwrite a week that's already here.
 
+   THE WINNER
+   In Bowl Week 1 the screen's title changes from "Heisman Watchlist"
+   to "Heisman Winner". That week's block carries `winner: true`
+   (node tools/heisman.js --week N --winner ...) and its rank-1
+   player is the winner. Go by the title, not the week number.
+
    Player shape:
      { rank, name, pos, team, year, number, archetype, ovr, height,
        weight, hometown, stats }
@@ -771,6 +777,20 @@ const HEISMAN = [
           { week: 12, opponent: "Illinois", result: "W 38-27", stats: [["CAR", 26], ["YARDS", 240], ["AVG", 9.2], ["TD", 3], ["FUMB", 0], ["BTK", 1], ["YAC", 39], ["LONG", 89], ["SNAPS", 56]] },
           { week: 13, opponent: "North Dakota State", result: "W 30-16", stats: [["CAR", 17], ["YARDS", 125], ["AVG", 7.4], ["TD", 3], ["FUMB", 1], ["BTK", 6], ["YAC", 23], ["LONG", 53], ["SNAPS", 58]] },
         ] },
+    ],
+  },
+  {
+    week: 16,
+    winner: true,
+    players: [
+      { rank: 1, name: "Quinton Martin Jr.", pos: "HB", team: "Oklahoma State", year: "SR (RS)", number: 9, archetype: "East/West Playmaker", ovr: 87, height: "6'1\"", weight: 207, hometown: "Belle Vernon, PA",
+        stats: [] },
+      { rank: 2, name: "Mitch Sanderson", pos: "HB", team: "Rutgers", year: "SR (RS)",
+        stats: [] },
+      { rank: 3, name: "Karson Cox", pos: "HB", team: "California", year: "JR (RS)",
+        stats: [] },
+      { rank: 4, name: "Paris Hurd-Davis", pos: "HB", team: "Mississippi State", year: "SR",
+        stats: [] },
     ],
   },
 ];
