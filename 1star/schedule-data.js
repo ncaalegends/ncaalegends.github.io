@@ -117,7 +117,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "UConn", location: "vs", teamScore: 28, opponentScore: 14 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "Dillon", location: "vs", neutral: true, title: "Sun Belt Championship", round: "ccg", teamScore: 24, opponentScore: 19 },
-      { week: 16, opponent: "Iowa", location: "vs", round: "cfp-r1" },
+      { week: 16, opponent: "Iowa", location: "vs", round: "cfp-r1", teamScore: 34, opponentScore: 30 },
     ],
   },
   {
