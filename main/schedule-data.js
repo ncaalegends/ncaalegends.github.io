@@ -457,7 +457,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Duke", location: "vs", stadium: "Hard Rock Stadium", teamScore: 27, opponentScore: 3 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, note: "BYE" },
-      { week: 16, opponent: "Auburn", location: "vs", neutral: true, title: "Birmingham Bowl", round: "bowl-w1" },
+      { week: 16, opponent: "Auburn", location: "vs", neutral: true, title: "Birmingham Bowl", round: "bowl-w1", teamScore: 48, opponentScore: 28 },
     ],
   },
   {
