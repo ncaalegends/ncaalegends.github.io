@@ -118,6 +118,7 @@ const TEAM_SCHEDULES = [
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "Dillon", location: "vs", neutral: true, title: "Sun Belt Championship", round: "ccg", teamScore: 24, opponentScore: 19 },
       { week: 16, opponent: "Iowa", location: "vs", round: "cfp-r1", teamScore: 34, opponentScore: 30 },
+      { week: 17, opponent: "New Glarus", location: "at", neutral: true, title: "Cotton", round: "cfp-qf" },
     ],
   },
   {
@@ -218,6 +219,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Minneapolis", location: "vs", teamScore: 38, opponentScore: 21 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "North Shore", location: "vs", neutral: true, title: "MAC Championship", round: "ccg", teamScore: 32, opponentScore: 10 },
+      { week: 17, opponent: "Baldwin Wallace", location: "vs", neutral: true, title: "Cotton", round: "cfp-qf" },
     ],
   },
   {
