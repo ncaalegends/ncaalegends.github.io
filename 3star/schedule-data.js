@@ -146,7 +146,7 @@ const TEAM_SCHEDULES = [
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "California", location: "at", neutral: true, title: "ACC Championship", round: "ccg", teamScore: 24, opponentScore: 9 },
       { week: 16, opponent: "California", location: "vs", stadium: "Bobby Dodd Stadium", round: "cfp-r1", teamScore: 30, opponentScore: 3 },
-      { week: 17, opponent: "Wisconsin", location: "at", neutral: true, title: "Rose", round: "cfp-qf" },
+      { week: 17, opponent: "Wisconsin", location: "at", neutral: true, title: "Rose", round: "cfp-qf", teamScore: 35, opponentScore: 28 },
     ],
   },
   {
@@ -228,7 +228,7 @@ const TEAM_SCHEDULES = [
       { week: 14, note: "Army-Navy Week" },
       { week: 15, note: "BYE" },
       { week: 16, opponent: "Clemson", location: "vs", stadium: "Reser Stadium", round: "cfp-r1", teamScore: 49, opponentScore: 14 },
-      { week: 17, opponent: "Rutgers", location: "at", neutral: true, title: "Orange", round: "cfp-qf" },
+      { week: 17, opponent: "Rutgers", location: "at", neutral: true, title: "Orange", round: "cfp-qf", teamScore: 21, opponentScore: 29 },
     ],
   },
   {
@@ -254,7 +254,7 @@ const TEAM_SCHEDULES = [
       { week: 13, note: "BYE" },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "Wisconsin", location: "at", neutral: true, title: "Big Ten Championship", round: "ccg", teamScore: 49, opponentScore: 28 },
-      { week: 17, opponent: "Oregon State", location: "vs", neutral: true, title: "Orange", round: "cfp-qf" },
+      { week: 17, opponent: "Oregon State", location: "vs", neutral: true, title: "Orange", round: "cfp-qf", teamScore: 29, opponentScore: 21 },
     ],
   },
   {
@@ -277,7 +277,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Minnesota", location: "vs", stadium: "Camp Randall Stadium", teamScore: 58, opponentScore: 7 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "Rutgers", location: "vs", neutral: true, title: "Big Ten Championship", round: "ccg", teamScore: 28, opponentScore: 49 },
-      { week: 17, opponent: "Georgia Tech", location: "vs", neutral: true, title: "Rose", round: "cfp-qf" },
+      { week: 17, opponent: "Georgia Tech", location: "vs", neutral: true, title: "Rose", round: "cfp-qf", teamScore: 28, opponentScore: 35 },
     ],
   },
 
@@ -325,7 +325,7 @@ const TEAM_SCHEDULES = [
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "Oklahoma State", location: "vs", neutral: true, title: "Big 12 Championship", round: "ccg", teamScore: 22, opponentScore: 15 },
       { week: 16, opponent: "Boise State", location: "vs", stadium: "Folsom Field", round: "cfp-r1", teamScore: 35, opponentScore: 7 },
-      { week: 17, opponent: "James Madison", location: "at", neutral: true, title: "Cotton", round: "cfp-qf" },
+      { week: 17, opponent: "James Madison", location: "at", neutral: true, title: "Cotton", round: "cfp-qf", teamScore: 31, opponentScore: 35 },
     ],
   },
   {
@@ -371,7 +371,7 @@ const TEAM_SCHEDULES = [
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "Colorado", location: "at", neutral: true, title: "Big 12 Championship", round: "ccg", teamScore: 15, opponentScore: 22 },
       { week: 16, opponent: "Oklahoma", location: "at", round: "cfp-r1", teamScore: 35, opponentScore: 28 },
-      { week: 17, opponent: "Mississippi State", location: "at", neutral: true, title: "Sugar", round: "cfp-qf" },
+      { week: 17, opponent: "Mississippi State", location: "at", neutral: true, title: "Sugar", round: "cfp-qf", teamScore: 42, opponentScore: 28 },
     ],
   },
 
@@ -418,7 +418,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Charlotte", location: "vs", stadium: "Bridgeforth Stadium", teamScore: 26, opponentScore: 7, sim: true },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, note: "BYE" },
-      { week: 17, opponent: "Colorado", location: "vs", neutral: true, title: "Cotton", round: "cfp-qf" },
+      { week: 17, opponent: "Colorado", location: "vs", neutral: true, title: "Cotton", round: "cfp-qf", teamScore: 35, opponentScore: 31 },
     ],
   },
   {
@@ -443,7 +443,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Ole Miss", location: "at", stadium: "Vaught-Hemingway Stadium", teamScore: 28, opponentScore: 7 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "Oklahoma", location: "vs", neutral: true, title: "SEC Championship", round: "ccg", teamScore: 24, opponentScore: 10 },
-      { week: 17, opponent: "Oklahoma State", location: "vs", neutral: true, title: "Sugar", round: "cfp-qf" },
+      { week: 17, opponent: "Oklahoma State", location: "vs", neutral: true, title: "Sugar", round: "cfp-qf", teamScore: 28, opponentScore: 42 },
     ],
   },
   {
