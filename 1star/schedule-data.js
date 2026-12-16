@@ -171,7 +171,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Appalachian State", location: "vs", teamScore: 32, opponentScore: 31 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "Baldwin Wallace", location: "at", neutral: true, title: "Sun Belt Championship", round: "ccg", teamScore: 19, opponentScore: 24 },
-      { week: 16, opponent: "Utah", location: "vs", neutral: true, title: "New Mexico Bowl", round: "bowl-w1" },
+      { week: 16, opponent: "Utah", location: "vs", neutral: true, title: "New Mexico Bowl", round: "bowl-w1", teamScore: 28, opponentScore: 31 },
     ],
   },
 
