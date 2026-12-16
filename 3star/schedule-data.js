@@ -147,7 +147,7 @@ const TEAM_SCHEDULES = [
       { week: 15, opponent: "California", location: "at", neutral: true, title: "ACC Championship", round: "ccg", teamScore: 24, opponentScore: 9 },
       { week: 16, opponent: "California", location: "vs", stadium: "Bobby Dodd Stadium", round: "cfp-r1", teamScore: 30, opponentScore: 3 },
       { week: 17, opponent: "Wisconsin", location: "at", neutral: true, title: "Rose", round: "cfp-qf", teamScore: 35, opponentScore: 28 },
-      { week: 18, opponent: "Rutgers", location: "at", neutral: true, round: "cfp-sf" },
+      { week: 18, opponent: "Rutgers", location: "at", neutral: true, round: "cfp-sf", teamScore: 38, opponentScore: 14 },
     ],
   },
   {
@@ -256,7 +256,7 @@ const TEAM_SCHEDULES = [
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "Wisconsin", location: "at", neutral: true, title: "Big Ten Championship", round: "ccg", teamScore: 49, opponentScore: 28 },
       { week: 17, opponent: "Oregon State", location: "vs", neutral: true, title: "Orange", round: "cfp-qf", teamScore: 29, opponentScore: 21 },
-      { week: 18, opponent: "Georgia Tech", location: "vs", neutral: true, round: "cfp-sf" },
+      { week: 18, opponent: "Georgia Tech", location: "vs", neutral: true, round: "cfp-sf", teamScore: 14, opponentScore: 38 },
     ],
   },
   {
