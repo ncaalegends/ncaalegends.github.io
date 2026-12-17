@@ -248,6 +248,7 @@ const TEAM_SCHEDULES = [
       { week: 15, opponent: "Michigan", location: "vs", neutral: true, title: "Big Ten Championship", round: "ccg", teamScore: 42, opponentScore: 21 },
       { week: 17, opponent: "Wake Forest", location: "vs", neutral: true, title: "Rose", round: "cfp-qf", teamScore: 49, opponentScore: 14 },
       { week: 18, opponent: "Clemson", location: "vs", neutral: true, round: "cfp-sf", teamScore: 38, opponentScore: 35 },
+      { week: 19, opponent: "West Virginia", location: "vs", neutral: true, title: "National Championship", round: "cfp-nc" },
     ],
   },
   {
@@ -271,7 +272,7 @@ const TEAM_SCHEDULES = [
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "LSU", location: "vs", neutral: true, title: "SEC Championship", round: "ccg", teamScore: 28, opponentScore: 14 },
       { week: 17, opponent: "LSU", location: "vs", neutral: true, title: "Sugar", round: "cfp-qf", teamScore: 38, opponentScore: 31 },
-      { week: 18, opponent: "West Virginia", location: "vs", neutral: true, round: "cfp-sf" },
+      { week: 18, opponent: "West Virginia", location: "vs", neutral: true, round: "cfp-sf", teamScore: 20, opponentScore: 30 },
     ],
   },
   {
@@ -364,7 +365,8 @@ const TEAM_SCHEDULES = [
       { week: 15, opponent: "TCU", location: "vs", neutral: true, title: "Big 12 Championship", round: "ccg", teamScore: 46, opponentScore: 41 },
       { week: 16, opponent: "Wyoming", location: "vs", stadium: "Milan Puskar Stadium", round: "cfp-r1", teamScore: 35, opponentScore: 28 },
       { week: 17, opponent: "California", location: "at", neutral: true, title: "Cotton", round: "cfp-qf", teamScore: 49, opponentScore: 42 },
-      { week: 18, opponent: "Texas", location: "at", neutral: true, round: "cfp-sf" },
+      { week: 18, opponent: "Texas", location: "at", neutral: true, round: "cfp-sf", teamScore: 30, opponentScore: 20 },
+      { week: 19, opponent: "Ohio State", location: "at", neutral: true, title: "National Championship", round: "cfp-nc" },
     ],
   },
   {
