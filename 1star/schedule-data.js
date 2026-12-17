@@ -118,7 +118,8 @@ const TEAM_SCHEDULES = [
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "Dillon", location: "vs", neutral: true, title: "Sun Belt Championship", round: "ccg", teamScore: 24, opponentScore: 19 },
       { week: 16, opponent: "Iowa", location: "vs", round: "cfp-r1", teamScore: 34, opponentScore: 30 },
-      { week: 17, opponent: "New Glarus", location: "at", neutral: true, title: "Cotton", round: "cfp-qf" },
+      { week: 17, opponent: "New Glarus", location: "at", neutral: true, title: "Cotton", round: "cfp-qf", teamScore: 3, opponentScore: 0 },
+      { week: 18, opponent: "Boise State", location: "vs", neutral: true, round: "cfp-sf" },
     ],
   },
   {
@@ -196,7 +197,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "New Glarus", location: "at", teamScore: 21, opponentScore: 38 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, note: "BYE" },
-      { week: 16, opponent: "Westeros", location: "vs", neutral: true, title: "Cure Bowl", round: "bowl-w1" },
+      { week: 16, opponent: "Westeros", location: "vs", neutral: true, title: "Cure Bowl", round: "bowl-w1", teamScore: 38, opponentScore: 35 },
     ],
   },
   {
@@ -219,7 +220,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Minneapolis", location: "vs", teamScore: 38, opponentScore: 21 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "North Shore", location: "vs", neutral: true, title: "MAC Championship", round: "ccg", teamScore: 32, opponentScore: 10 },
-      { week: 17, opponent: "Baldwin Wallace", location: "vs", neutral: true, title: "Cotton", round: "cfp-qf" },
+      { week: 17, opponent: "Baldwin Wallace", location: "vs", neutral: true, title: "Cotton", round: "cfp-qf", teamScore: 0, opponentScore: 3 },
     ],
   },
   {
@@ -312,7 +313,7 @@ const TEAM_SCHEDULES = [
       { week: 13, opponent: "Sam Houston", location: "at", teamScore: 16, opponentScore: 6 },
       { week: 14, note: "Army-Navy Week" },
       { week: 15, opponent: "Patriot Tech", location: "at", neutral: true, title: "C-USA Championship", round: "ccg", teamScore: 7, opponentScore: 17 },
-      { week: 16, opponent: "Minneapolis", location: "at", neutral: true, title: "Cure Bowl", round: "bowl-w1" },
+      { week: 16, opponent: "Minneapolis", location: "at", neutral: true, title: "Cure Bowl", round: "bowl-w1", teamScore: 35, opponentScore: 38 },
     ],
   },
 ];

@@ -42,5 +42,16 @@
    Empty is a valid state and the normal one until December.
    ============================================================ */
 const POSTSEASON = {
-  rounds: [],
+  rounds: [
+    { id: "cfp-r1", label: "CFP First Round", games: [
+      { home: "Ohio State", away: "South Carolina", neutral: true, homeScore: 48, awayScore: 13 },
+      { home: "Texas A&M", away: "SMU", neutral: true, homeScore: 28, awayScore: 23 },
+      { home: "Boise State", away: "BYU", neutral: true, homeScore: 17, awayScore: 9 },
+    ]},
+    { id: "cfp-qf", label: "CFP Quarterfinals", games: [
+      { home: "Ohio State", away: "USC", neutral: true, homeScore: 31, awayScore: 23 },
+      { home: "Texas A&M", away: "Penn State", neutral: true, homeScore: 28, awayScore: 21 },
+      { home: "Boise State", away: "Alabama", neutral: true, homeScore: 33, awayScore: 24 },
+    ]},
+  ],
 };
