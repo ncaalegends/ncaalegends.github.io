@@ -119,7 +119,8 @@ const TEAM_SCHEDULES = [
       { week: 15, opponent: "Dillon", location: "vs", neutral: true, title: "Sun Belt Championship", round: "ccg", teamScore: 24, opponentScore: 19 },
       { week: 16, opponent: "Iowa", location: "vs", round: "cfp-r1", teamScore: 34, opponentScore: 30 },
       { week: 17, opponent: "New Glarus", location: "at", neutral: true, title: "Cotton", round: "cfp-qf", teamScore: 3, opponentScore: 0 },
-      { week: 18, opponent: "Boise State", location: "vs", neutral: true, round: "cfp-sf" },
+      { week: 18, opponent: "Boise State", location: "vs", neutral: true, round: "cfp-sf", teamScore: 25, opponentScore: 14 },
+      { week: 19, opponent: "Texas A&M", location: "vs", neutral: true, title: "National Championship", round: "cfp-nc", teamScore: 23, opponentScore: 0 },
     ],
   },
   {

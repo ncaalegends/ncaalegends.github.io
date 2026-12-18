@@ -53,5 +53,8 @@ const POSTSEASON = {
       { home: "Texas A&M", away: "Penn State", neutral: true, homeScore: 28, awayScore: 21 },
       { home: "Boise State", away: "Alabama", neutral: true, homeScore: 33, awayScore: 24 },
     ]},
+    { id: "cfp-sf", label: "CFP Semifinals", games: [
+      { home: "Texas A&M", away: "Ohio State", neutral: true, homeScore: 28, awayScore: 25 },
+    ]},
   ],
 };
