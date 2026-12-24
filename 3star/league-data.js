@@ -69,8 +69,9 @@ const LEAGUE_INFO = {
      Pitt -> Pittsburgh     VA Tech -> Virginia Tech
 
    CONFERENCES are the league's own custom realignment, not the
-   real-world alignment — James Madison, North Texas, Charlotte and
-   North Dakota State genuinely sit in this league's SEC. Don't
+   real-world alignment — North Texas and UCF genuinely sit
+   in this league's SEC, James Madison in its ACC (from 2029), and
+   North Dakota State in its B1G. Don't
    "correct" these to stock conferences.
 
    espnId values are unverified — open /logo-check.html to eyeball
@@ -79,7 +80,7 @@ const LEAGUE_INFO = {
    ------------------------------------------------------------ */
 const COACHES = [
   { name: "Bl00dVayN3",      team: "California",         conference: "ACC", color: "#FDB515", twitch: "https://www.twitch.tv/bl00dvayn3", espnId: "25" },
-  { name: "Temptiger",       team: "James Madison",      conference: "SEC", color: "#9B6BD8", twitch: "https://www.twitch.tv/temptiger", espnId: "256" },
+  { name: "Temptiger",       team: "James Madison",      conference: "ACC", color: "#9B6BD8", twitch: "https://www.twitch.tv/temptiger", espnId: "256" },
   { name: "DiabeticSnail22", team: "North Texas",        conference: "SEC", color: "#35B06A", twitch: "https://www.twitch.tv/diabeticsnail22", espnId: "249", active: false },  // Went inactive here after Week 4; still active in the main dynasty. Weeks 0-4 stand (Texan_hog keeps the Week 4 loss); North Texas is CPU from Week 5. See the flag notes in main/league-data.js.
   { name: "Brian52682",      team: "Baylor",             conference: "XII", color: "#F5C542", twitch: "https://www.twitch.tv/brian52682", espnId: "239", active: false },  // Went inactive during 2028 Week 8 — weeks 0-7 stand as real head-to-head games; Baylor is CPU from Week 8 (at Houston) on.
   { name: "Dway",            team: "Iowa State",         conference: "XII", color: "#D6394E", twitch: "https://www.twitch.tv/dwayinspired", espnId: "66" },
@@ -91,10 +92,10 @@ const COACHES = [
   { name: "Trick whitey",    team: "Mississippi State",  conference: "SEC", color: "#B8324A", twitch: "https://www.twitch.tv/trickwhitey44", espnId: "344" },  // Rejoined for 2028 as Mississippi State, after leaving Maryland during 2027 championship week (entry above, active: false — Maryland stays CPU). Keep this entry AFTER the Maryland one: current identity reads the last matching roster entry. Same Trick whitey as the main dynasty: one Twitch, and one shared entry in tools/config.json for Discord pings.
   { name: "Texan_hog",       team: "North Dakota State", conference: "B1G", color: "#35B86A", twitch: "https://www.twitch.tv/texan_hog08", espnId: "2449" },
   { name: "RonRicoFSU",      team: "Colorado",           conference: "XII", color: "#CFB87C", twitch: "https://www.twitch.tv/ronricofsu", espnId: "38" },
-  { name: "EHDC12",          team: "North Carolina",     conference: "ACC", color: "#7BAFD4", twitch: "https://www.twitch.tv/DCGQManOfTheYear7", espnId: "153" },
-  { name: "wacky9speedy",    team: "Charlotte",          conference: "SEC", color: "#4FAE84", twitch: "https://www.twitch.tv/wacky9speedy", espnId: "2429" },
+  { name: "EHDC12",          team: "North Carolina",     conference: "ACC", color: "#7BAFD4", twitch: "https://www.twitch.tv/DCGQManOfTheYear7", espnId: "153", active: false },  // Left the league before the 2029 season — 2028 stands in seasons/2028/; North Carolina is CPU from 2029.
+  { name: "wacky9speedy",    team: "Charlotte",          conference: "SEC", color: "#4FAE84", twitch: "https://www.twitch.tv/wacky9speedy", espnId: "2429", active: false },  // Left the league before the 2029 season — 2028 stands in seasons/2028/; Charlotte is CPU from 2029.
   { name: "EYEDONTPULL19",   team: "UCF",                conference: "SEC", color: "#E0C158", twitch: "", espnId: "2116", active: false },  // Went inactive before the 2028 season — 2027 stands in seasons/2027/; UCF is CPU all of 2028.
-  { name: "RekenCrew",       team: "Oklahoma State",     conference: "XII", color: "#FF7300", twitch: "https://www.twitch.tv/rekencrew", espnId: "197" },  // Joined for 2027. Same RekenCrew as the main dynasty (Ohio State): one Twitch, and one shared entry in tools/config.json for Discord pings.
+  { name: "RekenCrew",       team: "Oklahoma State",     conference: "SEC", color: "#FF7300", twitch: "https://www.twitch.tv/rekencrew", espnId: "197" },  // Joined for 2027. Same RekenCrew as the main dynasty (Ohio State): one Twitch, and one shared entry in tools/config.json for Discord pings.
   { name: "BlueMiniMeaniee", team: "Oregon State",       conference: "B1G", color: "#DC4405", twitch: "https://www.twitch.tv/blueminimeaniee", espnId: "204" },  // Joined for 2027. Same BlueMiniMeaniee as the main dynasty (Cal): one Twitch, and one shared entry in tools/config.json for Discord pings.
   { name: "Miles",           team: "Rutgers",            conference: "B1G", color: "#E03A57", twitch: "https://www.twitch.tv/kyrvach", espnId: "164" },  // Took Rutgers over mid-2026 (joinedAtWeek: 11, now cleared) and is active for all of 2027 — the CPU weeks that flag guarded live in seasons/2026/. Same Miles as the main dynasty (Georgia): one Twitch, and one shared entry in tools/config.json for Discord pings.
 ];
