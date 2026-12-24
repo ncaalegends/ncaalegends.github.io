@@ -64,8 +64,8 @@ const SEASON = {
      conversion in both directions and explains the Eastern rule.
 
      Set BOTH to "" to hide the countdown line entirely. */
-  nextAdvanceAt: "2026-12-18T12:00:00-05:00",
-  nextAdvance: "Friday, December 18th - 12:00 PM EST",
+  nextAdvanceAt: "",
+  nextAdvance: "",
 };
 
 /* ------------------------------------------------------------

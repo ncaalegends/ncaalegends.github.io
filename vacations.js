@@ -83,4 +83,5 @@ const VACATIONS = [
   { coach: "Dway", start: "2026-11-19", end: "2026-11-23", added: "2026-11-17" },
   { coach: "Brian52682", start: "2026-12-05", end: "2026-12-12", added: "2026-10-29" },
   { coach: "Alex", start: "2026-12-16", end: "2026-12-18", added: "2026-11-14" },
+  { coach: "Dway", start: "2026-12-22", end: "2026-12-28", added: "2026-12-22" },
 ];
