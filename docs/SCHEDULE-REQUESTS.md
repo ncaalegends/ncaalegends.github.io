@@ -188,7 +188,7 @@ season, so both schools are CPU.
 |---|---|---|---|
 | Clemson (temptiger) at Oregon (Davey) | Clemson | Leg 1 of 2029–2030. **Legs flipped** (Josh approved) to get Oregon to 6 home games. | **Scheduled** — Week 4, at Oregon |
 | Ohio State (RekenCrew) at Clemson (temptiger) | Clemson | Leg 2 of 2028–2029 | **Scheduled** — Week 2, at Clemson |
-| Oregon (Davey) at WVU (diabeticsnail22) | WVU | Third slip. Oregon had three requests and two open games; Josh picked Oregon–TCU over it. | **Dropped** |
+| Oregon (Davey) at WVU (diabeticsnail22) | WVU | Third slip. Oregon had three requests and two open games; Josh picked Oregon–TCU over it. | **Deferred to 2030** |
 | WVU (diabeticsnail22) at Cal (BlueMiniMeaniee) | Cal | Leg 2 of 2028–2029 | **Scheduled** — Week 4, at Cal |
 | Cal (BlueMiniMeaniee) at UCLA (Dway) | UCLA | Standing annual series | **Scheduled** — Week 3, at UCLA |
 | LSU (chompdaddy) at Ohio State (RekenCrew) | Ohio State | Leg 2 of 2028–2029 | **Scheduled** — Week 5, at Ohio State |
@@ -226,12 +226,23 @@ Not requested. Listed so 2030 can vary opponents.
 | Matchup | Requested site | Notes | Status |
 |---|---|---|---|
 | Oregon (Davey) at Clemson (temptiger) | Clemson | Leg 2 of the 2029–2030 home-and-home. Reversed because the 2029 leg flipped. | Pending |
-| WVU (diabeticsnail22) at Oregon (Davey) | Oregon | The 2029 leg was dropped, so this return leg goes with it unless Josh revives the series | Dropped |
+| Oregon (Davey) at WVU (diabeticsnail22) | WVU | **Leg 1 of a 2030–2031 home-and-home** — moved here by Josh 2026-12-24 after three deferrals. Place this one first. | Pending |
 | UCLA (Dway) at Cal (BlueMiniMeaniee) | Cal | Standing annual series, sites alternating (2029 at UCLA → 2030 at Cal) | Pending |
 | LSU (chompdaddy) at TCU (oldarmy) | TCU | Leg 2 of the 2029–2030 home-and-home | Pending |
 | Ohio State (RekenCrew) at Texas (Big_Ry) | Texas | Leg 2 of the 2029–2030 home-and-home. Reversed because the 2029 leg flipped. | Pending |
 | TCU (oldarmy) at Oregon (Davey) | Oregon | Leg 2 of the 2029–2030 home-and-home | Pending |
 | Arkansas (texan_hog) at Colorado (turt17) | Colorado | Leg 2 of the 2029–2030 home-and-home. Reversed because the 2029 leg flipped. | Pending |
+
+> **Oregon carries three requests in 2030:** TCU at home, plus trips to Clemson
+> and WVU. He had only two open games in 2029, and the same crunch is what
+> bumped WVU. Check his open games first. If he is short of slots or home games,
+> flip the WVU legs (Oregon hosts 2030, WVU hosts 2031).
+
+## 2031 Season
+
+| Matchup | Requested site | Notes | Status |
+|---|---|---|---|
+| WVU (diabeticsnail22) at Oregon (Davey) | Oregon | Leg 2 of the 2030–2031 home-and-home | Pending |
 
 ---
 
@@ -313,9 +324,10 @@ Not requested. Listed so 2030 can vary opponents.
   preseason and now has a full entry in `main/schedule-data.js`.
 - 2028: at WVU
 
-### WVU (diabeticsnail22) ↔ Oregon (Davey) — home-and-home — **shifted twice**
-- 2027 and 2028: deferred
-- 2029: **dropped** in favor of Oregon–TCU. No legs were ever played.
+### WVU (diabeticsnail22) ↔ Oregon (Davey) — home-and-home — **shifted three times**
+- 2027, 2028 and 2029: deferred (2029 went to Oregon–TCU). No legs played yet.
+- 2030: at WVU (leg 1)
+- 2031: at Oregon (leg 2)
 
 ### Cal (BlueMiniMeaniee) ↔ WVU (diabeticsnail22) — home-and-home
 - 2028: at WVU
@@ -376,7 +388,7 @@ Not requested. Listed so 2030 can vary opponents.
 ---
 
 *Last updated: 2026-12-24 — 2029 slate built and written to `main/schedule-data.js`;
-Oregon–WVU dropped; three series flipped legs. Prior, 2026-12-23: reconciled against the #main-od-ncaa-27 Discord
+Oregon–WVU moved to 2030–2031; three series flipped legs. Prior, 2026-12-23: reconciled against the #main-od-ncaa-27 Discord
 thread: Ohio State–Texas, TCU–Oregon and Arkansas–Colorado added for 2029–2030; TCU–LSU and WVU–Cal confirmed by
 the coaches. Prior, 2026-12-22: Notre Dame (brian) left the league (2029 board unaffected);
 Cal–UCLA made a standing annual series; TCU–LSU added for 2029–2030. Prior: 2028 slate built and written to `main/schedule-data.js`; every
