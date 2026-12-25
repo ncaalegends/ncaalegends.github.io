@@ -174,56 +174,64 @@ Miami / Arkansas / Texas at Notre Dame, FSU at Georgia (restricted).
 Georgia (Miles) finished at **5 true home games** (plus Florida at EverBank and
 Indiana at Mercedes-Benz, both neutral) — accepted. Every other coach is at 6 or 7.
 
-## 2029 Season
+## 2029 Season — BUILT
 
-> **Notre Dame (brian) has left the league (noted 2026-12-22).** No 2029 requests
-> involved him, so the 2029 board is unaffected. Knock-on effects: his three 2028
-> games (TCU at ND wk 0, ND at Ohio State wk 3, ND at Oregon wk 4) are now
-> CPU games, the coached-team count drops to **19**, and TCU, Ohio State and
-> Oregon each lose one H2H game toward build rule 5 — recheck their counts.
-> Notre Dame is a CPU opponent from here on, so it no longer needs the week 15
-> "No conference championship (Independent)" note treatment as a coached team.
+Written to `main/schedule-data.js` on 2026-12-24 after an in-game check of all 18
+coached slates. 18 coached teams, 216 game rows, byes and week 14/15 notes
+included. Member preview at `main/2029-preview.html` (temporary — remove once the
+season starts). Brian (Notre Dame) and wacky9speedy (Miami) left before the
+season, so both schools are CPU.
 
-> **Home/away priority for 2029 (Josh, 2026-10-28):** these coaches were 6H/6A
-> in both 2027 and 2028 — give them **7 home / 5 away** in 2029 where the slots
-> allow: **Clemson (temptiger), Colorado (turt17), Michigan (projekt), Oregon
-> (Davey)**. Check their 2029 requested legs first: Clemson already hosts both
-> of his (Oregon, Ohio State), which helps. Oregon has two road legs (at
-> Clemson, at WVU), so his open slots need to go to home CPU games. Colorado
-> now hosts Arkansas, which helps him; Michigan still has no 2029 request.
->
-> **⚠ Oregon is now 0 home / 3 away on requested 2029 games** (at Clemson, at
-> WVU, at TCU) and 3 home / 0 away in 2030. That fights the 7-home priority
-> above: every remaining open 2029 slot has to be a home CPU game, and even
-> then 7 may not be reachable. Josh asked for TCU to host first; flipping that
-> leg (Oregon home 2029, TCU home 2030) fixes it in one move if the home count
-> doesn't work out at build time.
+**Josh's rule for this build: avoid user matchups in week 0.** There are none.
 
 | Matchup | Requested site | Notes | Status |
 |---|---|---|---|
-| Oregon (Davey) at Clemson (temptiger) | Clemson | Leg 1 of a 2029–2030 home-and-home | Pending |
-| Ohio State (RekenCrew) at Clemson (temptiger) | Clemson | Leg 2 — series **moved up a year** on 2026-10-28 (was 2029 at OSU / 2030 at Clemson) | Pending |
-| Oregon (Davey) at WVU (diabeticsnail22) | WVU | **Leg 1** — deferred twice (out of 2027, then out of 2028). Return leg 2030 at Oregon. | Pending |
-| WVU (diabeticsnail22) at Cal (BlueMiniMeaniee) | Cal | Leg 2 of the 2028–2029 home-and-home. **Confirmed in Discord 2026-12-22** — diabeticsnail22: "Gladly will keep cal since we played last year, that's BlueMiniMeaniee's call." No objection raised. | Pending |
-| Cal (BlueMiniMeaniee) at UCLA (Dway) | UCLA | **Standing annual series** — rolls over every year, sites alternating. No renewal needed. | Pending |
-| LSU (chompdaddy) at Ohio State (RekenCrew) | Ohio State | Leg 2 of the 2028–2029 home-and-home | Pending |
-| Arkansas (texan_hog) at USC (Bl00dVayN3) | USC | Leg 2 of the 2028–2029 home-and-home | Pending |
-| TCU (oldarmy) at LSU (chompdaddy) | LSU | Leg 1 of a 2029–2030 home-and-home. **Confirmed in Discord 2026-12-22** — chompdaddy asked, oldarmy accepted ("You can book this"). oldarmy ranks this a top priority. Host order Claude's call — LSU's only other 2029 leg is a road game at Ohio State. | Pending |
-| Arkansas (texan_hog) at Colorado (turt17) | Colorado | Leg 1 of a 2029–2030 home-and-home. Host order Claude's call — Colorado is on the 7-home priority list and had no 2029 request. | Pending |
-| Oregon (Davey) at TCU (oldarmy) | TCU | Leg 1 of a 2029–2030 home-and-home. TCU hosts first per Josh. **Conflicts with Oregon's 7-home priority — see note below.** | Pending |
-| Ohio State (RekenCrew) at Texas (Big_Ry) | Texas | **Leg 1 of a new 2029–2030 home-and-home. Agreed in Discord 2026-12-22** — Josh offered, Big_Ry is "open to anything". Host order Claude's call: Ohio State already hosts LSU in 2029, and Big_Ry had no 2029 request at all. | Pending |
+| Clemson (temptiger) at Oregon (Davey) | Clemson | Leg 1 of 2029–2030. **Legs flipped** (Josh approved) to get Oregon to 6 home games. | **Scheduled** — Week 4, at Oregon |
+| Ohio State (RekenCrew) at Clemson (temptiger) | Clemson | Leg 2 of 2028–2029 | **Scheduled** — Week 2, at Clemson |
+| Oregon (Davey) at WVU (diabeticsnail22) | WVU | Third slip. Oregon had three requests and two open games; Josh picked Oregon–TCU over it. | **Dropped** |
+| WVU (diabeticsnail22) at Cal (BlueMiniMeaniee) | Cal | Leg 2 of 2028–2029 | **Scheduled** — Week 4, at Cal |
+| Cal (BlueMiniMeaniee) at UCLA (Dway) | UCLA | Standing annual series | **Scheduled** — Week 3, at UCLA |
+| LSU (chompdaddy) at Ohio State (RekenCrew) | Ohio State | Leg 2 of 2028–2029 | **Scheduled** — Week 5, at Ohio State |
+| Arkansas (texan_hog) at USC (Bl00dVayN3) | USC | Leg 2 of 2028–2029 | **Scheduled** — Week 2, at USC |
+| TCU (oldarmy) at LSU (chompdaddy) | LSU | Leg 1 of 2029–2030 | **Scheduled** — Week 2, at LSU |
+| Colorado (turt17) at Arkansas (texan_hog) | Colorado | Leg 1 of 2029–2030. **Legs flipped** at Josh's request. | **Scheduled** — Week 3, at Arkansas |
+| Oregon (Davey) at TCU (oldarmy) | TCU | Leg 1 of 2029–2030 | **Scheduled** — Week 1, at TCU |
+| Texas (Big_Ry) at Ohio State (RekenCrew) | Texas | Leg 1 of 2029–2030. **Legs flipped** so Ohio State has 6 home games. | **Scheduled** — Week 1, at Ohio State |
+
+### Additional head-to-head games in 2029
+
+Not requested. Listed so 2030 can vary opponents.
+
+| Week | Game |
+|---|---|
+| 1 | Oklahoma at California |
+| 2 | Georgia at Michigan |
+| 2 | Wake Forest at Oklahoma |
+| 3 | Wake Forest at Georgia |
+
+### Home/away notes for 2029
+
+- **7 home:** Arkansas, Cal, LSU, Michigan, Oklahoma, USC.
+- **5 home:** Georgia, plus BYU at Mercedes-Benz and Florida at EverBank, both
+  neutral. Accepted, and the second year in a row at 5.
+- Everyone else is at 6. **Clemson, Colorado and Oregon** were on the 7-home
+  priority list and finished 6H/6A for a third straight year.
 
 ## 2030 Season
 
+> **Home/away priority for 2030:** Clemson, Colorado and Oregon have been 6H/6A
+> three years running, and Georgia has had 5 true home games two years running.
+> Give all four 7 home games where the slots allow.
+
 | Matchup | Requested site | Notes | Status |
 |---|---|---|---|
-| Clemson (temptiger) at Oregon (Davey) | Oregon | Leg 2 of the 2029–2030 home-and-home | Pending |
-| WVU (diabeticsnail22) at Oregon (Davey) | Oregon | Leg 2 of the twice-deferred Oregon–WVU series | Pending |
+| Oregon (Davey) at Clemson (temptiger) | Clemson | Leg 2 of the 2029–2030 home-and-home. Reversed because the 2029 leg flipped. | Pending |
+| WVU (diabeticsnail22) at Oregon (Davey) | Oregon | The 2029 leg was dropped, so this return leg goes with it unless Josh revives the series | Dropped |
 | UCLA (Dway) at Cal (BlueMiniMeaniee) | Cal | Standing annual series, sites alternating (2029 at UCLA → 2030 at Cal) | Pending |
 | LSU (chompdaddy) at TCU (oldarmy) | TCU | Leg 2 of the 2029–2030 home-and-home | Pending |
-| Texas (Big_Ry) at Ohio State (RekenCrew) | Ohio State | Leg 2 of the 2029–2030 home-and-home | Pending |
+| Ohio State (RekenCrew) at Texas (Big_Ry) | Texas | Leg 2 of the 2029–2030 home-and-home. Reversed because the 2029 leg flipped. | Pending |
 | TCU (oldarmy) at Oregon (Davey) | Oregon | Leg 2 of the 2029–2030 home-and-home | Pending |
-| Colorado (turt17) at Arkansas (texan_hog) | Arkansas | Leg 2 of the 2029–2030 home-and-home | Pending |
+| Arkansas (texan_hog) at Colorado (turt17) | Colorado | Leg 2 of the 2029–2030 home-and-home. Reversed because the 2029 leg flipped. | Pending |
 
 ---
 
@@ -306,18 +314,16 @@ Indiana at Mercedes-Benz, both neutral) — accepted. Every other coach is at 6 
 - 2028: at WVU
 
 ### WVU (diabeticsnail22) ↔ Oregon (Davey) — home-and-home — **shifted twice**
-- 2027: **deferred** — both teams were over-subscribed on editable slots.
-- 2028: **deferred again** — WVU's 2028 slots went to LSU, Oklahoma and Cal.
-- 2029: at WVU (leg 1)
-- 2030: at Oregon (leg 2)
+- 2027 and 2028: deferred
+- 2029: **dropped** in favor of Oregon–TCU. No legs were ever played.
 
 ### Cal (BlueMiniMeaniee) ↔ WVU (diabeticsnail22) — home-and-home
 - 2028: at WVU
 - 2029: at Cal
 
 ### Clemson (temptiger) ↔ Oregon (Davey) — home-and-home
-- 2029: at Clemson
-- 2030: at Oregon
+- 2029: at Oregon — legs flipped for Oregon's home count
+- 2030: at Clemson
 
 ### Clemson (temptiger) ↔ Ohio State (RekenCrew) — home-and-home — **moved up a year**
 - 2028: at Ohio State
@@ -341,14 +347,8 @@ Indiana at Mercedes-Benz, both neutral) — accepted. Every other coach is at 6 
   2030 requests. Different conferences (Big 12 / SEC), so build rule 3 is clear.
 
 ### Arkansas (texan_hog) ↔ Colorado (turt17) — home-and-home
-- 2029: at Colorado
-- 2030: at Arkansas
-- Host order wasn't specified. Colorado hosts first because he's on the 2029
-  7-home priority list and had no 2029 requested game at all; Arkansas is not
-  on that list. Side effect: Arkansas is 0 home / 2 away on 2029 requests
-  (at USC, at Colorado), so his open slots should be home CPU games.
-- Also satisfies turt17's Discord ask for a non-conference opponent "who isn't
-  an 8 star program."
+- 2029: at Arkansas — flipped at Josh's request
+- 2030: at Colorado
 
 ### TCU (oldarmy) ↔ Oregon (Davey) — home-and-home
 - 2029: at TCU
@@ -357,14 +357,11 @@ Indiana at Mercedes-Benz, both neutral) — accepted. Every other coach is at 6 
   I'll play em"), ranking it third behind LSU and Notre Dame.
 - TCU hosts first at Josh's request. This leaves Oregon with three road
   requested games in 2029 — flip the legs if his home count comes up short.
+  (Built as planned; the Clemson leg flipped instead.)
 
 ### Ohio State (RekenCrew) ↔ Texas (Big_Ry) — home-and-home
-- 2029: at Texas
-- 2030: at Ohio State
-- Agreed in Discord 2026-12-22. Years and host order were not specified: 2029
-  start chosen because Big_Ry had no 2029 request and build rule 5 needs him at
-  three H2H games; Texas hosts first because Ohio State already hosts LSU in
-  2029.
+- 2029: at Ohio State — flipped for Ohio State's home count
+- 2030: at Texas
 
 ### Cal (BlueMiniMeaniee) ↔ UCLA (Dway) — **standing annual series**
 - 2026: at Cal — played
@@ -378,7 +375,8 @@ Indiana at Mercedes-Benz, both neutral) — accepted. Every other coach is at 6 
 
 ---
 
-*Last updated: 2026-12-23 — reconciled against the #main-od-ncaa-27 Discord
+*Last updated: 2026-12-24 — 2029 slate built and written to `main/schedule-data.js`;
+Oregon–WVU dropped; three series flipped legs. Prior, 2026-12-23: reconciled against the #main-od-ncaa-27 Discord
 thread: Ohio State–Texas, TCU–Oregon and Arkansas–Colorado added for 2029–2030; TCU–LSU and WVU–Cal confirmed by
 the coaches. Prior, 2026-12-22: Notre Dame (brian) left the league (2029 board unaffected);
 Cal–UCLA made a standing annual series; TCU–LSU added for 2029–2030. Prior: 2028 slate built and written to `main/schedule-data.js`; every
