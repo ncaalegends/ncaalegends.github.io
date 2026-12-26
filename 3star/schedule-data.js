@@ -83,7 +83,7 @@ const TEAM_SCHEDULES = [
     team: "California",
     conference: "ACC",
     weeks: [
-      { week: 0, opponent: "San Diego State", location: "vs", stadium: "California Memorial Stadium" },
+      { week: 0, opponent: "San Diego State", location: "vs", stadium: "California Memorial Stadium", teamScore: 33, opponentScore: 7 },
       { week: 1, opponent: "Washington State", location: "at", stadium: "Gesa Field" },
       { week: 2, note: "BYE" },
       { week: 3, opponent: "UCLA", location: "vs", stadium: "California Memorial Stadium" },
@@ -243,7 +243,7 @@ const TEAM_SCHEDULES = [
        the CPU weeks it created belong to 2026 and live in
        seasons/2026/. */
     weeks: [
-      { week: 0, opponent: "Pittsburgh", location: "vs", stadium: "SHI Stadium" },
+      { week: 0, opponent: "Pittsburgh", location: "vs", stadium: "SHI Stadium", teamScore: 38, opponentScore: 28 },
       { week: 1, opponent: "Navy", location: "vs", stadium: "SHI Stadium" },
       { week: 2, opponent: "Georgia", location: "at", stadium: "Sanford Stadium" },
       { week: 3, opponent: "Central Michigan", location: "vs", stadium: "SHI Stadium" },
@@ -375,7 +375,7 @@ const TEAM_SCHEDULES = [
     /* Moved from the XII to the SEC for 2029, matching the in-game
        schedule screen and league-data.js. */
     weeks: [
-      { week: 0, opponent: "Nebraska", location: "vs", stadium: "Boone Pickens Stadium" },
+      { week: 0, opponent: "Nebraska", location: "vs", stadium: "Boone Pickens Stadium", teamScore: 34, opponentScore: 28 },
       { week: 1, opponent: "Tulsa", location: "vs", stadium: "Boone Pickens Stadium" },
       { week: 2, note: "BYE" },
       { week: 3, opponent: "LSU", location: "at", stadium: "Tiger Stadium" },
