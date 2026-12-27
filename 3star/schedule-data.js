@@ -115,7 +115,7 @@ const TEAM_SCHEDULES = [
     /* Oldarmy324's team from 2028 (he coached Pittsburgh through 2027). */
     weeks: [
       { week: 0, opponent: "Oklahoma", location: "vs", stadium: "Bobby Dodd Stadium", teamScore: 66, opponentScore: 14 },
-      { week: 1, opponent: "Ohio State", location: "at", stadium: "Ohio Stadium" },
+      { week: 1, opponent: "Ohio State", location: "at", stadium: "Ohio Stadium", teamScore: 27, opponentScore: 20 },
       { week: 2, opponent: "Louisville", location: "vs", stadium: "Bobby Dodd Stadium" },
       { week: 3, opponent: "NC State", location: "at", stadium: "Carter-Finley Stadium" },
       { week: 4, note: "BYE" },
@@ -139,7 +139,7 @@ const TEAM_SCHEDULES = [
        schedule screen and league-data.js. */
     weeks: [
       { week: 0, opponent: "Missouri", location: "at", stadium: "Faurot Field at Memorial Stadium", teamScore: 32, opponentScore: 27 },
-      { week: 1, opponent: "Duke", location: "at", stadium: "Wallace Wade Stadium" },
+      { week: 1, opponent: "Duke", location: "at", stadium: "Wallace Wade Stadium", teamScore: 37, opponentScore: 34 },
       { week: 2, opponent: "Wisconsin", location: "vs", stadium: "Bridgeforth Stadium" },
       { week: 3, opponent: "Old Dominion", location: "vs", stadium: "Bridgeforth Stadium" },
       { week: 4, note: "BYE" },
@@ -219,7 +219,7 @@ const TEAM_SCHEDULES = [
     conference: "B1G",
     weeks: [
       { week: 0, opponent: "Stanford", location: "vs", stadium: "Reser Stadium", teamScore: 38, opponentScore: 10 },
-      { week: 1, opponent: "Sacramento State", location: "vs", stadium: "Reser Stadium" },
+      { week: 1, opponent: "Sacramento State", location: "vs", stadium: "Reser Stadium", teamScore: 52, opponentScore: 0 },
       { week: 2, note: "BYE" },
       { week: 3, opponent: "Wisconsin", location: "at", stadium: "Camp Randall Stadium" },
       { week: 4, opponent: "Michigan", location: "vs", stadium: "Reser Stadium" },
@@ -296,7 +296,7 @@ const TEAM_SCHEDULES = [
     conference: "XII",
     weeks: [
       { week: 0, opponent: "Boise State", location: "vs", stadium: "Folsom Field", teamScore: 69, opponentScore: 24 },
-      { week: 1, opponent: "Arizona", location: "vs", stadium: "Folsom Field" },
+      { week: 1, opponent: "Arizona", location: "vs", stadium: "Folsom Field", teamScore: 42, opponentScore: 21 },
       { week: 2, note: "BYE" },
       { week: 3, opponent: "Colorado State", location: "at", stadium: "Canvas Stadium" },
       { week: 4, opponent: "Baylor", location: "vs", stadium: "Folsom Field" },
@@ -318,7 +318,7 @@ const TEAM_SCHEDULES = [
     conference: "XII",
     weeks: [
       { week: 0, opponent: "Tulane", location: "vs", stadium: "Jack Trice Stadium", teamScore: 38, opponentScore: 14 },
-      { week: 1, opponent: "Texas Tech", location: "at", stadium: "Jones Stadium" },
+      { week: 1, opponent: "Texas Tech", location: "at", stadium: "Jones Stadium", teamScore: 35, opponentScore: 24 },
       { week: 2, opponent: "Iowa", location: "vs", stadium: "Jack Trice Stadium" },
       { week: 3, opponent: "Missouri", location: "vs", stadium: "Jack Trice Stadium" },
       { week: 4, opponent: "West Virginia", location: "at", stadium: "Milan Puskar Stadium" },
@@ -352,7 +352,7 @@ const TEAM_SCHEDULES = [
        week 14 of 2027). */
     weeks: [
       { week: 0, opponent: "Clemson", location: "vs", stadium: "Davis Wade Stadium", teamScore: 33, opponentScore: 7 },
-      { week: 1, opponent: "Louisiana Tech", location: "vs", stadium: "Davis Wade Stadium" },
+      { week: 1, opponent: "Louisiana Tech", location: "vs", stadium: "Davis Wade Stadium", teamScore: 77, opponentScore: 3 },
       { week: 2, note: "BYE" },
       { week: 3, opponent: "Vanderbilt", location: "at", stadium: "FirstBank Stadium" },
       { week: 4, opponent: "Kent State", location: "vs", stadium: "Davis Wade Stadium" },
@@ -376,7 +376,7 @@ const TEAM_SCHEDULES = [
        schedule screen and league-data.js. */
     weeks: [
       { week: 0, opponent: "Nebraska", location: "vs", stadium: "Boone Pickens Stadium", teamScore: 34, opponentScore: 28 },
-      { week: 1, opponent: "Tulsa", location: "vs", stadium: "Boone Pickens Stadium" },
+      { week: 1, opponent: "Tulsa", location: "vs", stadium: "Boone Pickens Stadium", teamScore: 42, opponentScore: 19 },
       { week: 2, note: "BYE" },
       { week: 3, opponent: "LSU", location: "at", stadium: "Tiger Stadium" },
       { week: 4, note: "BYE" },
