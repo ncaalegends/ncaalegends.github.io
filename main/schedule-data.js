@@ -70,7 +70,7 @@ const TEAM_SCHEDULES = [
     conference: "ACC",
     weeks: [
       { week: 0, note: "BYE" },
-      { week: 1, opponent: "Oklahoma", location: "vs", stadium: "California Memorial Stadium" },
+      { week: 1, opponent: "Oklahoma", location: "vs", stadium: "California Memorial Stadium", teamScore: 52, opponentScore: 14 },
       { week: 2, opponent: "North Carolina", location: "vs", stadium: "California Memorial Stadium" },
       { week: 3, opponent: "UCLA", location: "at", stadium: "Rose Bowl Stadium" },
       { week: 4, opponent: "West Virginia", location: "vs", stadium: "California Memorial Stadium" },
@@ -92,7 +92,7 @@ const TEAM_SCHEDULES = [
     conference: "Big 12",
     weeks: [
       { week: 0, note: "BYE" },
-      { week: 1, opponent: "Oregon", location: "vs", stadium: "Amon G. Carter Stadium" },
+      { week: 1, opponent: "Oregon", location: "vs", stadium: "Amon G. Carter Stadium", teamScore: 51, opponentScore: 3 },
       { week: 2, opponent: "LSU", location: "at", stadium: "Tiger Stadium" },
       { week: 3, opponent: "Notre Dame", location: "vs", stadium: "Amon G. Carter Stadium" },
       { week: 4, note: "BYE" },
@@ -114,7 +114,7 @@ const TEAM_SCHEDULES = [
     conference: "ACC",
     weeks: [
       { week: 0, note: "BYE" },
-      { week: 1, opponent: "Syracuse", location: "at", stadium: "JMA Wireless Dome" },
+      { week: 1, opponent: "Syracuse", location: "at", stadium: "JMA Wireless Dome", teamScore: 49, opponentScore: 24 },
       { week: 2, opponent: "Ohio State", location: "vs", stadium: "Clemson Memorial Stadium" },
       { week: 3, opponent: "Pittsburgh", location: "vs", stadium: "Clemson Memorial Stadium" },
       { week: 4, opponent: "Oregon", location: "at", stadium: "Autzen Stadium" },
@@ -136,7 +136,7 @@ const TEAM_SCHEDULES = [
     conference: "SEC",
     weeks: [
       { week: 0, note: "BYE" },
-      { week: 1, opponent: "Minnesota", location: "at", neutral: true, stadium: "Mercedes-Benz Stadium" },
+      { week: 1, opponent: "Minnesota", location: "at", neutral: true, stadium: "Mercedes-Benz Stadium", teamScore: 49, opponentScore: 6 },
       { week: 2, opponent: "Middle Tennessee", location: "vs", stadium: "Ben Hill Griffin Stadium" },
       { week: 3, opponent: "Miami", location: "vs", stadium: "Ben Hill Griffin Stadium" },
       { week: 4, opponent: "Texas A&M", location: "at", stadium: "Kyle Field" },
@@ -158,7 +158,7 @@ const TEAM_SCHEDULES = [
     conference: "Big Ten",
     weeks: [
       { week: 0, note: "BYE" },
-      { week: 1, opponent: "TCU", location: "at", stadium: "Amon G. Carter Stadium" },
+      { week: 1, opponent: "TCU", location: "at", stadium: "Amon G. Carter Stadium", teamScore: 3, opponentScore: 51 },
       { week: 2, note: "BYE" },
       { week: 3, opponent: "Oregon State", location: "vs", stadium: "Autzen Stadium" },
       { week: 4, opponent: "Clemson", location: "vs", stadium: "Autzen Stadium" },
@@ -267,7 +267,7 @@ const TEAM_SCHEDULES = [
     conference: "Big Ten",
     weeks: [
       { week: 0, note: "BYE" },
-      { week: 1, opponent: "Utah State", location: "vs", stadium: "Los Angeles Memorial Coliseum" },
+      { week: 1, opponent: "Utah State", location: "vs", stadium: "Los Angeles Memorial Coliseum", teamScore: 32, opponentScore: 7 },
       { week: 2, opponent: "Arkansas", location: "vs", stadium: "Los Angeles Memorial Coliseum" },
       { week: 3, note: "BYE" },
       { week: 4, opponent: "Iowa", location: "vs", stadium: "Los Angeles Memorial Coliseum" },
@@ -333,7 +333,7 @@ const TEAM_SCHEDULES = [
     conference: "Big 12",
     weeks: [
       { week: 0, note: "BYE" },
-      { week: 1, opponent: "Pittsburgh", location: "vs", stadium: "Milan Puskar Stadium" },
+      { week: 1, opponent: "Pittsburgh", location: "vs", stadium: "Milan Puskar Stadium", teamScore: 42, opponentScore: 28 },
       { week: 2, opponent: "Duke", location: "vs", stadium: "Milan Puskar Stadium" },
       { week: 3, note: "BYE" },
       { week: 4, opponent: "California", location: "at", stadium: "California Memorial Stadium" },
@@ -399,7 +399,7 @@ const TEAM_SCHEDULES = [
     conference: "Big Ten",
     weeks: [
       { week: 0, note: "BYE" },
-      { week: 1, opponent: "San Diego St.", location: "vs", stadium: "Rose Bowl Stadium" },
+      { week: 1, opponent: "San Diego St.", location: "vs", stadium: "Rose Bowl Stadium", teamScore: 45, opponentScore: 7 },
       { week: 2, opponent: "Nebraska", location: "vs", stadium: "Rose Bowl Stadium" },
       { week: 3, opponent: "California", location: "vs", stadium: "Rose Bowl Stadium" },
       { week: 4, opponent: "Ohio State", location: "at", stadium: "Ohio Stadium" },
@@ -442,7 +442,7 @@ const TEAM_SCHEDULES = [
     conference: "SEC",
     weeks: [
       { week: 0, note: "BYE" },
-      { week: 1, opponent: "California", location: "at", stadium: "California Memorial Stadium" },
+      { week: 1, opponent: "California", location: "at", stadium: "California Memorial Stadium", teamScore: 14, opponentScore: 52 },
       { week: 2, opponent: "Wake Forest", location: "vs", stadium: "Gaylord-Oklahoma Memorial" },
       { week: 3, opponent: "Nebraska", location: "vs", stadium: "Gaylord-Oklahoma Memorial" },
       { week: 4, opponent: "Oklahoma State", location: "vs", stadium: "Gaylord-Oklahoma Memorial" },
@@ -478,7 +478,7 @@ const TEAM_SCHEDULES = [
     conference: "SEC",
     weeks: [
       { week: 0, note: "BYE" },
-      { week: 1, opponent: "SMU", location: "vs", stadium: "Tiger Stadium" },
+      { week: 1, opponent: "SMU", location: "vs", stadium: "Tiger Stadium", teamScore: 36, opponentScore: 19 },
       { week: 2, opponent: "TCU", location: "vs", stadium: "Tiger Stadium" },
       { week: 3, note: "BYE" },
       { week: 4, opponent: "Vanderbilt", location: "at", stadium: "FirstBank Stadium" },
@@ -501,7 +501,7 @@ const TEAM_SCHEDULES = [
     /* Texan_hog returned in the 2028 preseason, taking Arkansas from week 0. */
     weeks: [
       { week: 0, note: "BYE" },
-      { week: 1, opponent: "Tulsa", location: "vs", stadium: "DW Reynolds Razorback Stadium" },
+      { week: 1, opponent: "Tulsa", location: "vs", stadium: "DW Reynolds Razorback Stadium", teamScore: 42, opponentScore: 3 },
       { week: 2, opponent: "USC", location: "at", stadium: "Los Angeles Memorial Coliseum" },
       { week: 3, opponent: "Colorado", location: "vs", stadium: "DW Reynolds Razorback Stadium" },
       { week: 4, opponent: "Auburn", location: "vs", stadium: "DW Reynolds Razorback Stadium" },
