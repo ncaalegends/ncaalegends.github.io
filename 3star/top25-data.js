@@ -61,4 +61,35 @@
        team    must resolve to a roster or schedule team name
        record  the W-L string shown in the poll (e.g. "1-0")
    ============================================================ */
-const TOP25 = [];
+const TOP25 = [
+  {
+    week: 3,
+    teams: [
+      { rank: 1, team: "Georgia Tech", record: "4-0" },
+      { rank: 2, team: "James Madison", record: "4-0" },
+      { rank: 3, team: "Oklahoma State", record: "3-0" },
+      { rank: 4, team: "Mississippi State", record: "3-0" },
+      { rank: 5, team: "Oregon State", record: "2-0" },
+      { rank: 6, team: "Rutgers", record: "3-0" },
+      { rank: 7, team: "Colorado", record: "2-0" },
+      { rank: 8, team: "Tennessee", record: "2-0" },
+      { rank: 9, team: "Wisconsin", record: "1-1" },
+      { rank: 10, team: "California", record: "3-0" },
+      { rank: 11, team: "South Carolina", record: "2-0" },
+      { rank: 12, team: "Michigan", record: "2-0" },
+      { rank: 13, team: "Iowa State", record: "3-0" },
+      { rank: 14, team: "North Dakota State", record: "3-0" },
+      { rank: 15, team: "Oregon", record: "2-0" },
+      { rank: 16, team: "Georgia", record: "1-1" },
+      { rank: 17, team: "Oklahoma", record: "2-1" },
+      { rank: 18, team: "Indiana", record: "2-0" },
+      { rank: 19, team: "Clemson", record: "1-1" },
+      { rank: 20, team: "Ohio State", record: "1-1" },
+      { rank: 21, team: "Texas A&M", record: "2-0" },
+      { rank: 22, team: "Utah", record: "2-0" },
+      { rank: 23, team: "Ole Miss", record: "1-0" },
+      { rank: 24, team: "Washington", record: "1-1" },
+      { rank: 25, team: "Missouri", record: "1-1" },
+    ],
+  },
+];
