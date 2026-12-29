@@ -53,4 +53,18 @@
                   The newest week's log is what the player history
                   shows game by game.
    ============================================================ */
-const HEISMAN = [];
+const HEISMAN = [
+  {
+    week: 1,
+    players: [
+      { rank: 1, name: "Kaliq Lockett", pos: "WR", team: "Texas", year: "SR (RS)", number: 7, archetype: "Gadget", ovr: 96, height: "6'2\"", weight: 193, hometown: "Dallas, TX",
+        stats: [["CATCHES", 0], ["REC YDS", 0], ["REC TD", 0], ["LONG REC", 0], ["REC YAC", 0], ["DROPS", 0]] },
+      { rank: 2, name: "Keisean Henderson", pos: "QB", team: "Ohio State", year: "JR (RS)", number: 5, archetype: "Pocket Passer", ovr: 93, height: "6'5\"", weight: 201, hometown: "Houston, TX",
+        stats: [["PASS YDS", 0], ["PASS TD", 0], ["PASS COMP %", 0], ["PASS INT", 0], ["RUSH ATT", 0], ["RUSH YDS", 0]] },
+      { rank: 3, name: "Caleb Cunningham", pos: "WR", team: "Ohio State", year: "SR", number: 3, archetype: "Elusive Route Runner", ovr: 95, height: "6'1\"", weight: 220, hometown: "Booneville, MS",
+        stats: [["CATCHES", 0], ["REC YDS", 0], ["REC TD", 0], ["LONG REC", 0], ["REC YAC", 0], ["DROPS", 0]] },
+      { rank: 4, name: "Jasen Lopez", pos: "WR", team: "Florida State", year: "SR", number: 7, archetype: "Elusive Route Runner", ovr: 93, height: "6'0\"", weight: 194, hometown: "Hollywood, FL",
+        stats: [["CATCHES", 0], ["REC YDS", 0], ["REC TD", 0], ["LONG REC", 0], ["REC YAC", 0], ["DROPS", 0]] },
+    ],
+  },
+];
