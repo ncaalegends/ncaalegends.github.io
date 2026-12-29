@@ -48,4 +48,35 @@
        team    must resolve to a roster or schedule team name
        record  the W-L string shown in the poll (e.g. "1-0")
    ============================================================ */
-const TOP25 = [];
+const TOP25 = [
+  {
+    week: 1,
+    teams: [
+      { rank: 1, team: "Ohio State", record: "0-0" },
+      { rank: 2, team: "Oregon", record: "0-1" },
+      { rank: 3, team: "UCLA", record: "1-0" },
+      { rank: 4, team: "Texas", record: "0-0" },
+      { rank: 5, team: "Clemson", record: "1-0" },
+      { rank: 6, team: "California", record: "1-0" },
+      { rank: 7, team: "LSU", record: "1-0" },
+      { rank: 8, team: "Notre Dame", record: "0-0" },
+      { rank: 9, team: "Michigan", record: "0-0" },
+      { rank: 10, team: "West Virginia", record: "1-0" },
+      { rank: 11, team: "Georgia", record: "0-0" },
+      { rank: 12, team: "Florida", record: "1-0" },
+      { rank: 13, team: "TCU", record: "1-0" },
+      { rank: 14, team: "Florida State", record: "0-0" },
+      { rank: 15, team: "Wake Forest", record: "0-0" },
+      { rank: 16, team: "Colorado", record: "0-0" },
+      { rank: 17, team: "BYU", record: "1-0" },
+      { rank: 18, team: "SMU", record: "0-1" },
+      { rank: 19, team: "Tennessee", record: "0-0" },
+      { rank: 20, team: "Miami", record: "0-0" },
+      { rank: 21, team: "Utah", record: "0-0" },
+      { rank: 22, team: "Minnesota", record: "0-1" },
+      { rank: 23, team: "Alabama", record: "0-0" },
+      { rank: 24, team: "Boise State", record: "0-0" },
+      { rank: 25, team: "Memphis", record: "1-0" },
+    ],
+  },
+];
