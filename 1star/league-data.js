@@ -46,10 +46,10 @@
 const SEASON = {
   // In-game year for this season's data. See the long note in
   // main/league-data.js — it governs the seasons/<year>/ archive.
-  year: 2028,
+  year: 2029,
 
-  currentWeek: "OFFSEASON",
-  statusLine: "OFFSEASON",
+  currentWeek: "PRESEASON",
+  statusLine: "PRESEASON",
   nextAdvanceAt: "",
   nextAdvance: "",
 };
