@@ -223,7 +223,7 @@ const TEAM_SCHEDULES = [
     conference: "Big Ten",
     weeks: [
       { week: 0, note: "BYE" },
-      { week: 1, opponent: "Texas", location: "vs", stadium: "Ohio Stadium" },
+      { week: 1, opponent: "Texas", location: "vs", stadium: "Ohio Stadium", teamScore: 31, opponentScore: 20 },
       { week: 2, opponent: "Clemson", location: "at", stadium: "Clemson Memorial Stadium" },
       { week: 3, note: "BYE" },
       { week: 4, opponent: "UCLA", location: "vs", stadium: "Ohio Stadium" },
@@ -245,7 +245,7 @@ const TEAM_SCHEDULES = [
     conference: "SEC",
     weeks: [
       { week: 0, note: "BYE" },
-      { week: 1, opponent: "Ohio State", location: "at", stadium: "Ohio Stadium" },
+      { week: 1, opponent: "Ohio State", location: "at", stadium: "Ohio Stadium", teamScore: 20, opponentScore: 31 },
       { week: 2, note: "BYE" },
       { week: 3, opponent: "UTEP", location: "vs", stadium: "Texas Memorial Stadium" },
       { week: 4, opponent: "Notre Dame", location: "vs", stadium: "Texas Memorial Stadium" },
@@ -311,7 +311,7 @@ const TEAM_SCHEDULES = [
     conference: "Big Ten",
     weeks: [
       { week: 0, note: "BYE" },
-      { week: 1, opponent: "W. Michigan", location: "vs", stadium: "Michigan Stadium" },
+      { week: 1, opponent: "W. Michigan", location: "vs", stadium: "Michigan Stadium", teamScore: 34, opponentScore: 9 },
       { week: 2, opponent: "Georgia", location: "vs", stadium: "Michigan Stadium" },
       { week: 3, opponent: "Troy", location: "vs", stadium: "Michigan Stadium" },
       { week: 4, note: "BYE" },
