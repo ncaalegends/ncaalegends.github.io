@@ -40,10 +40,10 @@ const SEASON = {
      life as the dynasty runs. 2026 -> 2027 -> 2028 and so on. */
   year: 2029,
 
-  currentWeek: 1,
+  currentWeek: 2,
 
   // Shown in the hero. Update as the league moves through phases.
-  statusLine: "WEEK 1",
+  statusLine: "WEEK 2",
 
   /* ADVANCE DEADLINE — the one place real-world time appears.
      League rule: the next advance happens no later than 6:00 PM EDT
@@ -64,8 +64,8 @@ const SEASON = {
      conversion in both directions and explains the Eastern rule.
 
      Set BOTH to "" to hide the countdown line entirely. */
-  nextAdvanceAt: "2026-12-30T22:00:00-05:00",
-  nextAdvance: "Wednesday, December 30th - 10:00 PM EST",
+  nextAdvanceAt: "2027-01-02T22:00:00-05:00",
+  nextAdvance: "Saturday, January 2nd - 10:00 PM EST",
 };
 
 /* ------------------------------------------------------------
