@@ -246,7 +246,7 @@ const TEAM_SCHEDULES = [
       { week: 0, opponent: "Pittsburgh", location: "vs", stadium: "SHI Stadium", teamScore: 38, opponentScore: 28 },
       { week: 1, opponent: "Navy", location: "vs", stadium: "SHI Stadium", teamScore: 29, opponentScore: 27 },
       { week: 2, opponent: "Georgia", location: "at", stadium: "Sanford Stadium", teamScore: 28, opponentScore: 20 },
-      { week: 3, opponent: "Central Michigan", location: "vs", stadium: "SHI Stadium" },
+      { week: 3, opponent: "Central Michigan", location: "vs", stadium: "SHI Stadium", teamScore: 42, opponentScore: 10 },
       { week: 4, note: "BYE" },
       { week: 5, opponent: "Nebraska", location: "vs", stadium: "SHI Stadium" },
       { week: 6, opponent: "Ohio State", location: "at", stadium: "Ohio Stadium" },
