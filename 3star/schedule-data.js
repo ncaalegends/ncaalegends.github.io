@@ -298,7 +298,7 @@ const TEAM_SCHEDULES = [
       { week: 0, opponent: "Boise State", location: "vs", stadium: "Folsom Field", teamScore: 69, opponentScore: 24 },
       { week: 1, opponent: "Arizona", location: "vs", stadium: "Folsom Field", teamScore: 42, opponentScore: 21 },
       { week: 2, note: "BYE" },
-      { week: 3, opponent: "Colorado State", location: "at", stadium: "Canvas Stadium" },
+      { week: 3, opponent: "Colorado State", location: "at", stadium: "Canvas Stadium", teamScore: 45, opponentScore: 7 },
       { week: 4, opponent: "Baylor", location: "vs", stadium: "Folsom Field" },
       { week: 5, opponent: "Arizona State", location: "at", stadium: "Mountain America Stadium" },
       { week: 6, opponent: "Cincinnati", location: "at", stadium: "Nippert Stadium" },
