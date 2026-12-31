@@ -67,4 +67,29 @@ const HEISMAN = [
         stats: [["CATCHES", 0], ["REC YDS", 0], ["REC TD", 0], ["LONG REC", 0], ["REC YAC", 0], ["DROPS", 0]] },
     ],
   },
+  {
+    week: 2,
+    players: [
+      { rank: 1, name: "Kaliq Lockett", pos: "WR", team: "Texas", year: "SR (RS)", number: 7, archetype: "Gadget", ovr: 96, height: "6'2\"", weight: 193, hometown: "Dallas, TX",
+        stats: [["CATCHES", 3], ["REC YDS", 54], ["REC TD", 1], ["LONG REC", 24], ["REC YAC", 10], ["DROPS", 0]],
+        gameLog: [
+          { week: 1, opponent: "Ohio State", result: "L 31-20", stats: [["REC", 3], ["YARDS", 54], ["AVG", 18], ["TD", 1], ["RAC", 10], ["RAC AVG", 3.3], ["LONG", 24], ["SNAPS", 36]] },
+        ] },
+      { rank: 2, name: "Keisean Henderson", pos: "QB", team: "Ohio State", year: "JR (RS)", number: 5, archetype: "Pocket Passer", ovr: 93, height: "6'5\"", weight: 201, hometown: "Houston, TX",
+        stats: [["PASS YDS", 252], ["PASS TD", 3], ["PASS COMP %", 69], ["PASS INT", 1], ["RUSH ATT", 5], ["RUSH YDS", 0]],
+        gameLog: [
+          { week: 1, opponent: "Texas", result: "W 31-20", stats: [["RATING", 195.9], ["YARDS", 252], ["TD", 3], ["INT", 1], ["LONG", 75], ["SACKS", 1], ["COMP", 16], ["ATT", 23], ["COMP%", 69], ["YPA", 11], ["SNAPS", 48]] },
+        ] },
+      { rank: 3, name: "Caleb Cunningham", pos: "WR", team: "Ohio State", year: "SR", number: 3, archetype: "Elusive Route Runner", ovr: 95, height: "6'1\"", weight: 220, hometown: "Booneville, MS",
+        stats: [["CATCHES", 2], ["REC YDS", 91], ["REC TD", 1], ["LONG REC", 75], ["REC YAC", 80], ["DROPS", 0]],
+        gameLog: [
+          { week: 1, opponent: "Texas", result: "W 31-20", stats: [["REC", 2], ["YARDS", 91], ["AVG", 45.5], ["TD", 1], ["RAC", 80], ["RAC AVG", 40], ["LONG", 75], ["SNAPS", 46]] },
+        ] },
+      { rank: 4, name: "Jasen Lopez", pos: "WR", team: "Florida State", year: "SR", number: 7, archetype: "Elusive Route Runner", ovr: 93, height: "6'0\"", weight: 194, hometown: "Hollywood, FL",
+        stats: [["CATCHES", 5], ["REC YDS", 59], ["REC TD", 1], ["LONG REC", 28], ["REC YAC", 11], ["DROPS", 0]],
+        gameLog: [
+          { week: 1, opponent: "Duke", result: "W 49-21", stats: [["REC", 5], ["YARDS", 59], ["AVG", 11.8], ["TD", 1], ["RAC", 11], ["RAC AVG", 2.2], ["LONG", 28], ["SNAPS", 68]] },
+        ] },
+    ],
+  },
 ];
