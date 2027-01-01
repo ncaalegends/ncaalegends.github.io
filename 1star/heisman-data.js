@@ -53,4 +53,18 @@
                   The newest week's log is what the player history
                   shows game by game.
    ============================================================ */
-const HEISMAN = [];
+const HEISMAN = [
+  {
+    week: 0,
+    players: [
+      { rank: 1, name: "Jerome Bettis Jr.", pos: "WR", team: "Baldwin Wallace", year: "SR (RS)", number: 7, archetype: "Elusive Route Runner", ovr: 92, height: "6'2\"", weight: 204, hometown: "Atlanta, GA",
+        stats: [["CATCHES", 0], ["REC YDS", 0], ["REC TD", 0], ["LONG REC", 0], ["REC YAC", 0], ["DROPS", 0]] },
+      { rank: 2, name: "Byrd Ficklin", pos: "QB", team: "Florida State", year: "SR (RS)", number: 15, archetype: "Pure Runner", ovr: 90, height: "6'1\"", weight: 204, hometown: "Muskogee, OK",
+        stats: [["PASS YDS", 0], ["PASS TD", 0], ["PASS COMP %", 0], ["PASS INT", 0], ["RUSH ATT", 0], ["RUSH YDS", 0]] },
+      { rank: 3, name: "Michael Terry III", pos: "WR", team: "Texas", year: "SR (RS)", number: 11, archetype: "Contested Specialist", ovr: 91, height: "6'3\"", weight: 234, hometown: "San Antonio, TX",
+        stats: [["CATCHES", 0], ["REC YDS", 0], ["REC TD", 0], ["LONG REC", 0], ["REC YAC", 0], ["DROPS", 0]] },
+      { rank: 4, name: "Akili Smith Jr.", pos: "QB", team: "Washington", year: "SR (RS)", number: 18, archetype: "Pocket Passer", ovr: 89, height: "6'5\"", weight: 237, hometown: "San Diego, CA",
+        stats: [["PASS YDS", 0], ["PASS TD", 0], ["PASS COMP %", 0], ["PASS INT", 0], ["RUSH ATT", 0], ["RUSH YDS", 0]] },
+    ],
+  },
+];
