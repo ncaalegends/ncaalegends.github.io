@@ -61,4 +61,35 @@
        team    must resolve to a roster or schedule team name
        record  the W-L string shown in the poll (e.g. "1-0")
    ============================================================ */
-const TOP25 = [];
+const TOP25 = [
+  {
+    week: 0,
+    teams: [
+      { rank: 1, team: "Baldwin Wallace", record: "0-0" },
+      { rank: 2, team: "Ohio State", record: "0-0" },
+      { rank: 3, team: "New Glarus", record: "0-0" },
+      { rank: 4, team: "Texas A&M", record: "0-0" },
+      { rank: 5, team: "USC", record: "0-0" },
+      { rank: 6, team: "Alabama", record: "0-0" },
+      { rank: 7, team: "Penn State", record: "0-0" },
+      { rank: 8, team: "Indiana", record: "0-0" },
+      { rank: 9, team: "Georgia", record: "0-0" },
+      { rank: 10, team: "SMU", record: "0-0" },
+      { rank: 11, team: "Michigan", record: "0-0" },
+      { rank: 12, team: "Iowa", record: "0-0" },
+      { rank: 13, team: "Tennessee", record: "0-0" },
+      { rank: 14, team: "Miami", record: "0-0" },
+      { rank: 15, team: "BYU", record: "0-0" },
+      { rank: 16, team: "Washington", record: "0-0" },
+      { rank: 17, team: "Nebraska", record: "0-0" },
+      { rank: 18, team: "North Shore", record: "0-0" },
+      { rank: 19, team: "South Carolina", record: "0-0" },
+      { rank: 20, team: "Boise State", record: "0-0" },
+      { rank: 21, team: "Kansas State", record: "0-0" },
+      { rank: 22, team: "LSU", record: "0-0" },
+      { rank: 23, team: "Texas", record: "0-0" },
+      { rank: 24, team: "Colorado", record: "0-0" },
+      { rank: 25, team: "Appalachian State", record: "0-0" },
+    ],
+  },
+];
