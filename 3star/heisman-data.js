@@ -89,4 +89,40 @@ const HEISMAN = [
         ] },
     ],
   },
+  {
+    week: 4,
+    players: [
+      { rank: 1, name: "George Harris", pos: "HB", team: "California", year: "SO", number: 23, archetype: "East/West Playmaker", ovr: 78, height: "5'10\"", weight: 182, hometown: "Wayne, NJ",
+        stats: [["RUSH ATT", 93], ["RUSH YDS", 875], ["YPC", 9], ["RUSH TD", 8], ["CATCHES", 12], ["REC YDS", 57]],
+        gameLog: [
+          { week: 0, opponent: "San Diego State", result: "W 33-7", stats: [["CAR", 17], ["YARDS", 97], ["AVG", 5.7], ["TD", 1], ["FUMB", 0], ["BTK", 1], ["YAC", 23], ["LONG", 28], ["SNAPS", 35]] },
+          { week: 1, opponent: "Washington State", result: "W 38-31", stats: [["CAR", 26], ["YARDS", 378], ["AVG", 14.5], ["TD", 4], ["FUMB", 0], ["BTK", 3], ["YAC", 61], ["LONG", 78], ["SNAPS", 43]] },
+          { week: 3, opponent: "UCLA", result: "W 42-7", stats: [["CAR", 24], ["YARDS", 260], ["AVG", 10.8], ["TD", 2], ["FUMB", 0], ["BTK", 2], ["YAC", 43], ["LONG", 71], ["SNAPS", 32]] },
+          { week: 4, opponent: "Virginia Tech", result: "L 28-24", stats: [["CAR", 26], ["YARDS", 140], ["AVG", 5.4], ["TD", 1], ["FUMB", 0], ["BTK", 0], ["YAC", 29], ["LONG", 34], ["SNAPS", 46]] },
+        ] },
+      { rank: 2, name: "De'Andre Lawry", pos: "HB", team: "James Madison", year: "SR", number: 42, archetype: "East/West Playmaker", ovr: 84, height: "6'2\"", weight: 220, hometown: "Middletown, DE",
+        stats: [["RUSH ATT", 87], ["RUSH YDS", 576], ["YPC", 6], ["RUSH TD", 6], ["CATCHES", 15], ["REC YDS", 151]],
+        gameLog: [
+          { week: 0, opponent: "Missouri", result: "W 32-27", stats: [["CAR", 20], ["YARDS", 175], ["AVG", 8.8], ["TD", 2], ["FUMB", 0], ["BTK", 2], ["YAC", 38], ["LONG", 23], ["SNAPS", 59]] },
+          { week: 1, opponent: "Duke", result: "W 37-34", stats: [["CAR", 20], ["YARDS", 162], ["AVG", 8.1], ["TD", 1], ["FUMB", 0], ["BTK", 3], ["YAC", 38], ["LONG", 17], ["SNAPS", 65]] },
+          { week: 2, opponent: "Wisconsin", result: "W 28-24", stats: [["CAR", 22], ["YARDS", 110], ["AVG", 5], ["TD", 1], ["FUMB", 0], ["BTK", 2], ["YAC", 24], ["LONG", 15], ["SNAPS", 58]] },
+          { week: 3, opponent: "Old Dominion", result: "W 54-17", stats: [["CAR", 25], ["YARDS", 129], ["AVG", 5.2], ["TD", 2], ["FUMB", 0], ["BTK", 2], ["YAC", 58], ["LONG", 12], ["SNAPS", 49]] },
+        ] },
+      { rank: 3, name: "Jeffrey Overton Jr.", pos: "HB", team: "North Dakota State", year: "SR (RS)", number: 6, archetype: "East/West Playmaker", ovr: 88, height: "5'9\"", weight: 211, hometown: "Salem, VA",
+        stats: [["RUSH ATT", 69], ["RUSH YDS", 608], ["YPC", 8], ["RUSH TD", 5], ["CATCHES", 10], ["REC YDS", 142]],
+        gameLog: [
+          { week: 0, opponent: "Houston", result: "W 37-34", stats: [["CAR", 19], ["YARDS", 112], ["AVG", 5.9], ["TD", 2], ["FUMB", 0], ["BTK", 1], ["YAC", 21], ["LONG", 32], ["SNAPS", 53]] },
+          { week: 2, opponent: "Baylor", result: "W 38-34", stats: [["CAR", 22], ["YARDS", 230], ["AVG", 10.5], ["TD", 2], ["FUMB", 0], ["BTK", 1], ["YAC", 41], ["LONG", 75], ["SNAPS", 58]] },
+          { week: 3, opponent: "BYU", result: "W 54-14", stats: [["CAR", 28], ["YARDS", 266], ["AVG", 9.5], ["TD", 1], ["FUMB", 0], ["BTK", 1], ["YAC", 42], ["LONG", 65], ["SNAPS", 63]] },
+        ] },
+      { rank: 4, name: "Terrell Mitchell", pos: "HB", team: "Rutgers", year: "SR (RS)", number: 26, archetype: "East/West Playmaker", ovr: 88, height: "5'8\"", weight: 209, hometown: "Hillsdale, NJ",
+        stats: [["RUSH ATT", 61], ["RUSH YDS", 385], ["YPC", 6], ["RUSH TD", 5], ["CATCHES", 13], ["REC YDS", 157]],
+        gameLog: [
+          { week: 0, opponent: "Pittsburgh", result: "W 38-28", stats: [["CAR", 20], ["YARDS", 97], ["AVG", 4.8], ["TD", 1], ["FUMB", 0], ["BTK", 0], ["YAC", 20], ["LONG", 16], ["SNAPS", 48]] },
+          { week: 1, opponent: "Navy", result: "W 29-27", stats: [["CAR", 6], ["YARDS", 20], ["AVG", 3.3], ["TD", 0], ["FUMB", 0], ["BTK", 1], ["YAC", 8], ["LONG", 7], ["SNAPS", 23]] },
+          { week: 2, opponent: "Georgia", result: "W 28-20", stats: [["CAR", 20], ["YARDS", 131], ["AVG", 6.6], ["TD", 2], ["FUMB", 0], ["BTK", 1], ["YAC", 24], ["LONG", 30], ["SNAPS", 52]] },
+          { week: 3, opponent: "Central Michigan", result: "W 42-10", stats: [["CAR", 15], ["YARDS", 137], ["AVG", 9.1], ["TD", 2], ["FUMB", 0], ["BTK", 2], ["YAC", 17], ["LONG", 24], ["SNAPS", 35]] },
+        ] },
+    ],
+  },
 ];
