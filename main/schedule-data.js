@@ -71,7 +71,7 @@ const TEAM_SCHEDULES = [
     weeks: [
       { week: 0, note: "BYE" },
       { week: 1, opponent: "Oklahoma", location: "vs", stadium: "California Memorial Stadium", teamScore: 52, opponentScore: 14 },
-      { week: 2, opponent: "North Carolina", location: "vs", stadium: "California Memorial Stadium" },
+      { week: 2, opponent: "North Carolina", location: "vs", stadium: "California Memorial Stadium", teamScore: 34, opponentScore: 31 },
       { week: 3, opponent: "UCLA", location: "at", stadium: "Rose Bowl Stadium" },
       { week: 4, opponent: "West Virginia", location: "vs", stadium: "California Memorial Stadium" },
       { week: 5, opponent: "Louisville", location: "at", stadium: "L&N Stadium" },
@@ -137,7 +137,7 @@ const TEAM_SCHEDULES = [
     weeks: [
       { week: 0, note: "BYE" },
       { week: 1, opponent: "Minnesota", location: "at", neutral: true, stadium: "Mercedes-Benz Stadium", teamScore: 49, opponentScore: 6 },
-      { week: 2, opponent: "Middle Tennessee", location: "vs", stadium: "Ben Hill Griffin Stadium" },
+      { week: 2, opponent: "Middle Tennessee", location: "vs", stadium: "Ben Hill Griffin Stadium", teamScore: 45, opponentScore: 7 },
       { week: 3, opponent: "Miami", location: "vs", stadium: "Ben Hill Griffin Stadium" },
       { week: 4, opponent: "Texas A&M", location: "at", stadium: "Kyle Field" },
       { week: 5, opponent: "Mississippi St", location: "vs", stadium: "Ben Hill Griffin Stadium" },
@@ -290,7 +290,7 @@ const TEAM_SCHEDULES = [
     weeks: [
       { week: 0, note: "BYE" },
       { week: 1, opponent: "BYU", location: "vs", neutral: true, stadium: "Mercedes-Benz Stadium", teamScore: 42, opponentScore: 45 },
-      { week: 2, opponent: "Michigan", location: "at", stadium: "Michigan Stadium" },
+      { week: 2, opponent: "Michigan", location: "at", stadium: "Michigan Stadium", teamScore: 12, opponentScore: 27 },
       { week: 3, opponent: "Wake Forest", location: "vs", stadium: "Sanford Stadium" },
       { week: 4, note: "BYE" },
       { week: 5, opponent: "Ole Miss", location: "vs", stadium: "Sanford Stadium" },
@@ -312,7 +312,7 @@ const TEAM_SCHEDULES = [
     weeks: [
       { week: 0, note: "BYE" },
       { week: 1, opponent: "W. Michigan", location: "vs", stadium: "Michigan Stadium", teamScore: 34, opponentScore: 9 },
-      { week: 2, opponent: "Georgia", location: "vs", stadium: "Michigan Stadium" },
+      { week: 2, opponent: "Georgia", location: "vs", stadium: "Michigan Stadium", teamScore: 27, opponentScore: 12 },
       { week: 3, opponent: "Troy", location: "vs", stadium: "Michigan Stadium" },
       { week: 4, note: "BYE" },
       { week: 5, opponent: "Purdue", location: "vs", stadium: "Michigan Stadium" },
