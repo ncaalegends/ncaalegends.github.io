@@ -48,10 +48,10 @@ const SEASON = {
   // main/league-data.js — it governs the seasons/<year>/ archive.
   year: 2029,
 
-  currentWeek: "PRESEASON",
-  statusLine: "PRESEASON",
-  nextAdvanceAt: "",
-  nextAdvance: "",
+  currentWeek: 0,
+  statusLine: "WEEK 0",
+  nextAdvanceAt: "2027-01-03T22:00:00-05:00",
+  nextAdvance: "Sunday, January 3rd - 10:00 PM EST",
 };
 
 /* ------------------------------------------------------------
