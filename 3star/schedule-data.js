@@ -222,7 +222,7 @@ const TEAM_SCHEDULES = [
       { week: 1, opponent: "Sacramento State", location: "vs", stadium: "Reser Stadium", teamScore: 52, opponentScore: 0 },
       { week: 2, note: "BYE" },
       { week: 3, opponent: "Wisconsin", location: "at", stadium: "Camp Randall Stadium", teamScore: 34, opponentScore: 24 },
-      { week: 4, opponent: "Michigan", location: "vs", stadium: "Reser Stadium" },
+      { week: 4, opponent: "Michigan", location: "vs", stadium: "Reser Stadium", teamScore: 43, opponentScore: 31 },
       { week: 5, note: "BYE" },
       { week: 6, opponent: "Houston", location: "vs", stadium: "Reser Stadium" },
       { week: 7, opponent: "Michigan State", location: "at", stadium: "Spartan Stadium" },
