@@ -85,4 +85,5 @@ const VACATIONS = [
   { coach: "Alex", start: "2026-12-16", end: "2026-12-18", added: "2026-11-14" },
   { coach: "Dway", start: "2026-12-22", end: "2026-12-28", added: "2026-12-22" },
   { coach: "RekenCrew", start: "2026-12-26", end: "2026-12-27", added: "2026-12-24" },
+  { coach: "Trick whitey", start: "2027-01-07", end: "2027-01-18", added: "2027-01-01" },
 ];
