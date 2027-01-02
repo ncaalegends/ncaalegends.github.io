@@ -115,7 +115,7 @@ const TEAM_SCHEDULES = [
     weeks: [
       { week: 0, note: "BYE" },
       { week: 1, opponent: "Syracuse", location: "at", stadium: "JMA Wireless Dome", teamScore: 49, opponentScore: 24 },
-      { week: 2, opponent: "Ohio State", location: "vs", stadium: "Clemson Memorial Stadium" },
+      { week: 2, opponent: "Ohio State", location: "vs", stadium: "Clemson Memorial Stadium", teamScore: 26, opponentScore: 27 },
       { week: 3, opponent: "Pittsburgh", location: "vs", stadium: "Clemson Memorial Stadium" },
       { week: 4, opponent: "Oregon", location: "at", stadium: "Autzen Stadium" },
       { week: 5, opponent: "Georgia Tech", location: "at", stadium: "Bobby Dodd Stadium" },
@@ -224,7 +224,7 @@ const TEAM_SCHEDULES = [
     weeks: [
       { week: 0, note: "BYE" },
       { week: 1, opponent: "Texas", location: "vs", stadium: "Ohio Stadium", teamScore: 31, opponentScore: 20 },
-      { week: 2, opponent: "Clemson", location: "at", stadium: "Clemson Memorial Stadium" },
+      { week: 2, opponent: "Clemson", location: "at", stadium: "Clemson Memorial Stadium", teamScore: 27, opponentScore: 26 },
       { week: 3, note: "BYE" },
       { week: 4, opponent: "UCLA", location: "vs", stadium: "Ohio Stadium" },
       { week: 5, opponent: "LSU", location: "vs", stadium: "Ohio Stadium" },
@@ -356,7 +356,7 @@ const TEAM_SCHEDULES = [
     weeks: [
       { week: 0, note: "BYE" },
       { week: 1, opponent: "Utah", location: "at", stadium: "Rice-Eccles Stadium", teamScore: 28, opponentScore: 20 },
-      { week: 2, opponent: "Colorado State", location: "vs", stadium: "Folsom Field" },
+      { week: 2, opponent: "Colorado State", location: "vs", stadium: "Folsom Field", teamScore: 36, opponentScore: 19 },
       { week: 3, opponent: "Arkansas", location: "at", stadium: "DW Reynolds Razorback Stadium" },
       { week: 4, note: "BYE" },
       { week: 5, opponent: "West Virginia", location: "at", stadium: "Milan Puskar Stadium" },
